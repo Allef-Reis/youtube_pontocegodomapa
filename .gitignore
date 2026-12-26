@@ -1,0 +1,17 @@
+# Pesados ou refeitos pelos scripts
+cache/
+saida/
+modelos/
+dados/baixados/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+# Ambiente
+.venv/
+__pycache__/
+.env
+Thumbs.db
+desktop.ini
+.DS_Store

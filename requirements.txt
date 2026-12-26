@@ -1,0 +1,11 @@
+numpy
+scipy
+opencv-python-headless
+pillow
+cairocffi
+shapely
+pyproj
+onnxruntime
+soundfile
+phonemizer-fork
+espeakng-loader

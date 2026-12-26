@@ -1,0 +1,39 @@
+{
+  "duracao": 64,
+  "voz": "pm_alex",
+  "velocidade": 0.96,
+  "falas": [
+    {
+      "inicio": 1.2,
+      "texto": "Cada ponto de luz neste mapa são dez mil brasileiros. Repare onde a luz quase não chega."
+    },
+    {
+      "inicio": 9.3,
+      "texto": "Por que quase metade do Brasil é tão vazia?"
+    },
+    {
+      "inicio": 16.9,
+      "texto": "A Região Norte ocupa quarenta e cinco por cento do território. Mas tem só oito e meio por cento da população."
+    },
+    {
+      "inicio": 25.9,
+      "texto": "No Norte, são menos de cinco pessoas por quilômetro quadrado. No Sudeste, são quase noventa e duas."
+    },
+    {
+      "inicio": 34.9,
+      "texto": "O primeiro motivo é histórico. O Brasil foi ocupado a partir do litoral, e mais da metade da população ainda vive perto do mar."
+    },
+    {
+      "inicio": 43.9,
+      "texto": "O segundo é a floresta. Ali, muitas vezes, o rio faz papel de estrada. Manaus sozinha reúne mais da metade da população do Amazonas."
+    },
+    {
+      "inicio": 52.4,
+      "texto": "Mas vazio no mapa não é vazio de gente. Mais de dezessete milhões de pessoas vivem ali."
+    },
+    {
+      "inicio": 60.0,
+      "texto": "E você, moraria na parte escura?"
+    }
+  ]
+}
