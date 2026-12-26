@@ -10,7 +10,7 @@ Mapas marcados como "esquema" são ilustrativos e não pretendem precisão geogr
 import os, sys, json, math, subprocess
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
-from shapely.geometry import LineString, Polygon, Point
+from shapely.geometry import LineString, Polygon, Point, box
 from shapely.ops import unary_union
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 import mapa as M
@@ -21,7 +21,7 @@ FPS = 30
 TP = json.load(open(os.path.join(CACHE, 'tempos.json'), encoding='utf8'))
 FALAS = {}
 for f in TP['falas']: FALAS[(f['bloco'], f['n'])] = f
-FINAL = 16.0                       # segundos de tela final (para os elementos do YouTube)
+FINAL = 20.0                       # segundos de tela final (para os elementos do YouTube)
 DUR = TP['duracao'] + FINAL - 4.0  # narrar.py já deixa 4 s depois da última fala
 
 def I(b, n): return FALAS[(b, n)]['inicio']
@@ -217,17 +217,19 @@ def frame(t):
     cam = camera(t)
     q = Quadro(cam)
     colonial = win(t, b0('barreira') - 0.4, b0('fronteira') - 0.2, 1.0, 1.0)
-    q.terra(relevo=0.6, vizinhos=0.74 + 0.2 * colonial)
-    q.divisas(alpha=0.75 * (1 - colonial * 0.85), estados=cam.zoom < 200)
+    perto = min(1, max(0, (cam.zoom - 900) / 900))   # contornos de país são grosseiros demais de perto
+    q.terra(relevo=0.6, vizinhos=0.74 + 0.2 * colonial + (0.26 - 0.2 * colonial) * perto)
+    q.divisas(alpha=0.75 * (1 - colonial * 0.85) * (1 - perto), estados=cam.zoom < 200)
     # rios: na abertura, o Paraná se desenha de norte a sul
     t_rio = (0.8, Z('abertura', 0))
     if t < t_rio[1] + 0.5:
         q.rios(alpha=0, bacia=0.25 * e(t, 0.5, 2))
-        q.linha(trecho(binar(PARANA_NE, -15.5, -34.0, 0.08), 0, e(t, *t_rio)), M.AGUA, 3.2, 1.0)
+        lat_f = -15.5 - 18.5 * e(t, *t_rio)
+        q.linha(PARANA_NE.intersection(box(-70, lat_f, -40, 0)), M.AGUA, 3.2, 1.0)
         if cam.zoom > 200: q.rios(alpha=e(t, t_rio[1] - 1, t_rio[1] + 1))
     else:
         bac = max(win(t, b0('quedas') - 0.8, Z('quedas', 0) + 1.5, 1, 1.5), 0.6 * win(t, b0('barreira'), I('barreira', 6) + 1, 1, 1))
-        q.rios(alpha=1.0, bacia=bac)
+        q.rios(alpha=1.0, bacia=bac * (1 - perto))
     # lago
     fr_lago = lago_frac(t)
     q.lago(fr_lago)
@@ -341,6 +343,7 @@ def frame(t):
     f = min(e(t, 0, 1.2), 1 - e(t, DUR - 1.0, DUR))
     return cv2.convertScaleAbs(fr, alpha=f) if f < 1 else fr
 VERDE_F = tuple(c / 255 for c in VERDE)
+CRED = spr([L('Mapa: © colaboradores do OpenStreetMap · Divisas: IBGE · Relevo: Copernicus DEM', 'Regular', 20, (150, 166, 188))])
 
 def rotulo(fr, cam, nome, lonlat, t, a, dx=14, dy=-30, cor=BRANCO, tam=28):
     if a <= 0: return
@@ -374,13 +377,13 @@ def sobre(fr, t, cam):
     rotulo(fr, cam, 'Porto Coronel Renato', (QUEDAS[0] - 0.05, QUEDAS[1] + 0.05), t, win(t, I('fronteira', 5) + 0.5, Z('fronteira', 5) + 0.3), -300, -60, VERM)
 
     # ---------- abertura ----------
-    T([L('Na fronteira entre', s=58), L('Brasil e Paraguai,', s=58, g=18),
-       L([('mais água que o ', BRANCO)], 'Medium', 36, g=0), L([('Niágara', AZUL), (' e o ', BRANCO), ('Iguaçu', AZUL), (' juntos.', BRANCO)], 'Medium', 36)],
+    T([L('Como some', s=58), L('uma cachoeira', s=58, g=18),
+       L([('com mais água que o ', BRANCO)], 'Medium', 36, g=0), L([('Niágara', AZUL), (' e o ', BRANCO), ('Iguaçu', AZUL), (' juntos?', BRANCO)], 'Medium', 36)],
       I('abertura', 0) + 0.3, Z('abertura', 0) + 0.5, 380)
     T([L('Sete Quedas', s=72, c=TURQ), L('Guaíra (PR)', 'Medium', 34, CINZA)], I('abertura', 1) + 1.5, Z('abertura', 1) + 0.4, 420)
     a = win(t, I('abertura', 2), I('abertura', 3) + 1.0, 0.4, 0.6)
     if a > 0:
-        d = dia(t, *T_ENCHE_A); data = f'{12 + d:02d}/10/1982'
+        d = dia(t, *T_ENCHE_A); data = f'{13 + d:02d}/10/1982'
         put(fr, spr([L('OUTUBRO DE 1982', 'SemiBold', 30, CINZA, 6), L(data, 'B', 92, BRANCO, 4), L(f'dia {d} de 14', 'Medium', 34, AZUL)]), x, 380, a)
     T([L('De propósito.', s=72, c=OURO)], I('abertura', 3) + 2.2, Z('abertura', 3) + 0.6, 460)
     a = win(t, I('abertura', 4) + 0.3, b0('quedas') - 0.3, 0.8, 0.8)
@@ -406,6 +409,7 @@ def sobre(fr, t, cam):
     # esquema dos 19 saltos em 7 grupos
     a = win(t, I('quedas', 3), Z('quedas', 3) + 0.4)
     if a > 0:
+        escurecer(fr, 0.45 * a)
         put(fr, spr([L('19 saltos', s=64, c=TURQ), L('em 7 grupos', s=64), L('esquema ilustrativo', 'Regular', 24, CINZA)]), x, 330, a)
         grupos = [3, 2, 3, 4, 2, 3, 2]; k = 0
         o = fr.copy()
@@ -480,7 +484,9 @@ def sobre(fr, t, cam):
       I('fronteira', 6) + 0.3, Z('fronteira', 6) + 0.4, 380)
     T([L('Demarcação:', s=56), L('sem data.', s=56, c=OURO)], I('fronteira', 7) + 0.2, Z('fronteira', 7) + 0.4, 420)
     T([L('26/04/1973', 'SemiBold', 32, CINZA, 6), L('Tratado', s=60), L('de Itaipu', s=60, c=OURO), L('a ~170 km rio abaixo', 'Medium', 34, CINZA)], I('fronteira', 8) + 0.3, Z('fronteira', 8) + 0.4, 360)
-    T([L('Nunca julgada.', s=58), L('Coberta pela água.', s=58, c=AZUL)], I('fronteira', 9) + 0.2, Z('fronteira', 9) + 0.8, 420)
+    T([L('Nunca julgada.', s=58), L('Coberta pela água.', s=58, c=AZUL)], I('fronteira', 9) + 0.2, Z('fronteira', 9) + 0.4, 420)
+    T([L('Você já tinha ouvido', s=54), L('falar dessa disputa?', s=54, c=OURO, g=16), L('Conta nos comentários.', 'Medium', 34, CINZA)],
+      I('fronteira', 10) + 0.2, Z('fronteira', 10) + 0.8, 400)
 
     # ---------- 4. últimos dias ----------
     ev = [(I('ultimos_dias', 2), 0.02, '04/06/1981', CINZA), (I('ultimos_dias', 3), 0.40, '17/01/1982', VERM),
@@ -507,7 +513,7 @@ def sobre(fr, t, cam):
     T([L('Previsto: meses.', s=54), L([('Mas o rio estava ', BRANCO), ('em cheia.', AZUL)], 'SemiBold', 40)], I('ultimos_dias', 10) + 0.3, Z('ultimos_dias', 10) + 0.2, 400)
     a = win(t, Z('ultimos_dias', 10), I('ultimos_dias', 13) - 0.2, 0.4, 0.6)
     if a > 0:
-        d = dia(t, *T_ENCHE_U); data = f'{12 + d:02d}/10/1982'
+        d = dia(t, *T_ENCHE_U); data = f'{13 + d:02d}/10/1982'
         put(fr, spr([L(f'DIA {d}', 'B', 120, AZUL if d < 14 else BRANCO, 4), L(data, 'SemiBold', 40, BRANCO)]), x, 340, a)
         ani = e(t, I('ultimos_dias', 11) + 2.5, I('ultimos_dias', 11) + 4)
         if ani > 0 and t < Z('ultimos_dias', 11) + 0.5:
@@ -566,6 +572,8 @@ def sobre(fr, t, cam):
         put(fr, spr([L('Você ou alguém da sua família', 'SemiBold', 40, BRANCO), L('chegou a ver as Sete Quedas?', 'B', 52, OURO)]), 960, 150, a, centro=True)
         put(fr, spr([L('PONTO CEGO DO MAPA', 'B', 40, BRANCO)]), 960, 930, a * e(t, Z('fecho', 2), Z('fecho', 2) + 1), centro=True)
 
+    # ---------- crédito fixo do mapa (exigência da licença do OpenStreetMap) ----------
+    put(fr, CRED, 1880 - CRED[1].shape[1], 1036, 0.9 * (1 - win(t, DUR - FINAL, DUR + 1, 1, 0.01)))
     # ---------- fontes no rodapé ----------
     for a0, b0_, txt in FONTES_TELA:
         al = win(t, a0 + 0.5, b0_ - 0.5, 1, 1) * 0.9 * (1 - win(t, I('ultimos_dias', 2), Z('ultimos_dias', 13) + 0.5))

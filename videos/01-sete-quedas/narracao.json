@@ -1,5 +1,5 @@
 {
-  "titulo": "A cachoeira gigante que o Brasil afogou",
+  "titulo": "A cachoeira gigante que o Brasil afogou (Sete Quedas)",
   "voz": "pm_alex",
   "velocidade": 0.96,
   "pausa": 0.45,
@@ -9,16 +9,16 @@
       "id": "abertura",
       "titulo": "",
       "falas": [
-        {"texto": "Na fronteira entre o Brasil e o Paraguai, existia uma cachoeira com mais água do que o Niágara e as Cataratas do Iguaçu juntos.",
+        {"texto": "Como desaparece uma cachoeira com mais água do que o Niágara e as Cataratas do Iguaçu juntos?",
          "tela": "escuro; o mapa da América do Sul acende; o rio Paraná se desenha de norte a sul"},
-        {"texto": "Ela ficava aqui, no rio Paraná, ao lado da cidade de Guaíra.",
+        {"texto": "Ela ficava aqui, no rio Paraná, na fronteira com o Paraguai, ao lado da cidade de Guaíra.",
          "tela": "zoom até Guaíra; anel turquesa no ponto das quedas"},
         {"texto": "Em outubro de mil novecentos e oitenta e dois, ela levou catorze dias para desaparecer.",
          "legenda": "Em outubro de 1982, ela levou 14 dias para desaparecer.",
          "tela": "contador 13/10 a 27/10; o lago avança até o anel"},
         {"texto": "Não houve terremoto nem seca. Ela foi coberta por um lago. De propósito.",
          "tela": "o anel apaga; só o lago"},
-        {"texto": "Esta é a história de Sete Quedas, e de como uma disputa de fronteira terminou debaixo d'água.",
+        {"texto": "Esta é a história de Sete Quedas: a disputa de fronteira que terminou debaixo d'água, os últimos dias da cachoeira, e o que ainda aparece quando o lago baixa.",
          "tela": "título do vídeo"}
       ]
     },
@@ -104,7 +104,9 @@
          "legenda": "Em 1973, veio o Tratado de Itaipu. A usina seria construída a uns 170 km rio abaixo. E o lago dela chegaria até Guaíra.",
          "tela": "barragem marcada em Foz; régua de 170 km até Guaíra"},
         {"texto": "A disputa nunca foi julgada. Ela foi coberta pela água.",
-         "tela": "o contorno do futuro lago aparece tracejado e engole o trecho disputado"}
+         "tela": "o contorno do futuro lago aparece tracejado e engole o trecho disputado"},
+        {"texto": "Antes de seguir: você já tinha ouvido falar dessa disputa entre o Brasil e o Paraguai? Me conta nos comentários.",
+         "tela": "pergunta para comentário, no meio do vídeo"}
       ]
     },
     {

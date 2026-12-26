@@ -19,7 +19,6 @@ TEXTO = (240, 244, 250)    # #F0F4FA
 LITORAL = (110, 190, 255)  # #6EBEFF
 DIVISA = (32, 56, 86)      # Terra um pouco mais clara, só para as divisas
 
-CONTORNO = os.path.join(RAIZ, 'dados', 'baixados', 'brazil-states.geojson')
 
 def fonte(nome, t): return ImageFont.truetype(os.path.join(FONTE, nome), t)
 
@@ -50,13 +49,10 @@ def mapa(W, H, altura, cx, cy, escala=1.0):
     return camada, P
 
 def terra(img, P, divisas=True, litoral=2):
-    """Pinta o Brasil com a cor Terra (contorno: click_that_hood, baixado por dados/baixar_dados.py)."""
-    import json
-    if not os.path.exists(CONTORNO):
-        raise SystemExit('Falta o contorno: rode python dados/baixar_dados.py')
-    estados = json.load(open(CONTORNO, encoding='utf8'))['features']
-    aneis = [[P(lon, lat) for lon, lat in anel[0]]
-             for f in estados for anel in f['geometry']['coordinates']]
+    """Pinta o Brasil com a cor Terra (contorno: malha oficial dos estados do IBGE, ferramentas/ibge.py)."""
+    import sys
+    sys.path.insert(0, os.path.join(RAIZ, 'ferramentas')); import ibge
+    aneis = [[P(lon, lat) for lon, lat in anel] for g in ibge.estados().values() for anel in ibge.aneis(g)]
     W, H = img.size
     mascara = Image.new('L', (W, H), 0); dm = ImageDraw.Draw(mascara)
     for a in aneis: dm.polygon(a, fill=255)

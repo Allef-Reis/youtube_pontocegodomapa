@@ -7,7 +7,9 @@ Saídas:
   cache/relevo.npz  sombreamento do relevo (uint8) e altitude (float16), grade de 1/1200 grau
   cache/vetores.pkl lago de Itaipu, rios, Ilha Grande, países, estados e cidades (lon/lat)
 """
-import os, json, glob, pickle
+import os, sys, json, glob, pickle
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'ferramentas'))
+import ibge
 import numpy as np
 import tifffile
 from shapely.geometry import Polygon, MultiPolygon, LineString, shape, box
@@ -92,8 +94,7 @@ def vetores():
     paises = json.load(open(os.path.join(D, 'ne_50m_admin_0_countries.geojson'), encoding='utf8'))['features']
     V['paises'] = {f['properties']['ADM0_A3']: shape(f['geometry']).buffer(0) for f in paises
                    if f['properties']['CONTINENT'] == 'South America' or f['properties']['ADM0_A3'] == 'FRA'}
-    est = json.load(open(os.path.join(D, 'brazil-states.geojson'), encoding='utf8'))['features']
-    V['estados'] = {f['properties']['sigla']: shape(f['geometry']).buffer(0) for f in est}
+    V['estados'] = ibge.estados()          # malha oficial do IBGE
     # rios da bacia em escala continental (Natural Earth 1:10m)
     ne = json.load(open(os.path.join(D, 'ne_10m_rivers_lake_centerlines.geojson'), encoding='utf8'))['features']
     BACIA = {'Paraná', 'Grande', 'Paranaíba', 'Tietê', 'Paranapanema', 'Ivaí', 'Ivinheima', 'Pardo', 'Verde'}

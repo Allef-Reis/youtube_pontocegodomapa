@@ -54,12 +54,18 @@ def blocos(texto):
     return final
 
 def main(pasta):
-    n = json.load(open(os.path.join(pasta, 'narracao.json'), encoding='utf8'))
+    tp = os.path.join(pasta, 'cache', 'tempos.json')
+    if os.path.exists(tp):   # formato em blocos: tempos medidos por ferramentas/narrar.py
+        n = json.load(open(tp, encoding='utf8'))
+    else:
+        n = json.load(open(os.path.join(pasta, 'narracao.json'), encoding='utf8'))
     falas = n['falas']; fim_video = n['duracao']
     srt, i = [], 1
     for k, f in enumerate(falas):
         ini = f['inicio']
-        fim = falas[k + 1]['inicio'] - 0.15 if k + 1 < len(falas) else min(fim_video, ini + 6)
+        prox = falas[k + 1]['inicio'] - 0.15 if k + 1 < len(falas) else min(fim_video, ini + 6)
+        fim = min(prox, f['fim'] + 0.4) if 'fim' in f else prox
+        if not f.get('legenda'): f.pop('legenda', None)
         partes = blocos(f.get('legenda', f['texto'])); total = sum(len(p) for p in partes); t = ini
         for p in partes:
             d = (fim - ini) * len(p) / total

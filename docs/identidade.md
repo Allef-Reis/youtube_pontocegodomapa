@@ -20,6 +20,14 @@
 
 Voz provisória: **Alex** (Kokoro, `pm_alex`), velocidade 0,96. A ideia é avaliar a voz clonada do próprio autor mais para a frente.
 
+## Personalidade (definida em 26/12/2026)
+
+- **Tom:** contador de histórias. Cada vídeo começa por uma pessoa, uma cena ou um lugar concreto. Os números vêm depois, para responder ao que a história levantou.
+- **Lugar de fala:** alguém de cidade grande do Sudeste/Sul. As comparações vêm do dia a dia de quem vive em metrópole: trânsito, prédio, aluguel e fila.
+- **Voz:** Alex narra. A opinião e o fecho são gravados pelo autor, com a voz dele. No roteiro, essas falas aparecem como `[AUTOR]`.
+- **Assinatura:** "a conta na tela". Em todo vídeo, uma conta é feita passo a passo sobre o mapa, com os números da fonte.
+- **Evitar:** listas genéricas, frases de efeito vazias, abertura e trilha iguais às do vídeo anterior e lembranças inventadas.
+
 ## Visual
 
 | Uso | Cor |

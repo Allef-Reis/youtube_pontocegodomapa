@@ -1,0 +1,307 @@
+{
+  "titulo": "Coloquei 203 milhões de brasileiros no menor estado do país",
+  "voz": "pm_alex",
+  "velocidade": 0.97,
+  "pausa": 0.42,
+  "pausa_bloco": 1.5,
+  "pronuncia": {
+    "Velho Chico": "Velho Xico",
+    "MapBiomas": "Map Biomas"
+  },
+  "blocos": [
+    {
+      "id": "abertura",
+      "titulo": "",
+      "falas": [
+        {
+          "texto": "Segunda-feira, sete da manhã, Aracaju. Você abre a porta de casa e não consegue sair.",
+          "tela": "noite virando manhã; uma rua de Aracaju vista de cima, um único ponto de luz que é você"
+        },
+        {
+          "texto": "Tem gente na calçada, no ponto de ônibus, na fila da padaria. Porque esta noite, o Brasil inteiro se mudou para Sergipe.",
+          "tela": "o mapa do Brasil acende com os 5.570 municípios; as luzes se soltam e voam para Sergipe"
+        },
+        {
+          "texto": "Duzentos e três milhões de pessoas, no menor estado do país. Cabe?",
+          "legenda": "203 milhões de pessoas, no menor estado do país. Cabe?",
+          "tela": "o país apagado; Sergipe incandescente; a palavra CABE?"
+        },
+        {
+          "texto": "Eu fiz a conta. E a resposta tem uma pegadinha: existe uma cidade brasileira, de verdade, onde as pessoas já vivem mais apertadas do que nessa Sergipe lotada.",
+          "tela": "um segundo anel, ainda sem nome, pisca em outro ponto do mapa (Taboão da Serra), com um ponto de interrogação"
+        },
+        {
+          "texto": "Até o fim do dia, você vai saber qual é. Então vamos acompanhar esse dia, hora por hora.",
+          "tela": "relógio no canto: 7:00; título do vídeo"
+        }
+      ]
+    },
+    {
+      "id": "conta",
+      "titulo": "7h · A conta",
+      "falas": [
+        {
+          "texto": "Primeiro, o tamanho do problema. Sergipe tem vinte e um mil, novecentos e trinta e oito quilômetros quadrados. É o menor estado do Brasil. Caberiam umas trezentas e oitenta e oito Sergipes dentro do país.",
+          "legenda": "Primeiro, o tamanho do problema. Sergipe tem 21.938 km². É o menor estado do Brasil. Caberiam umas 388 Sergipes dentro do país.",
+          "tela": "Sergipe recortado e carimbado sobre o Brasil, em grade, até cobrir o país: contador 1 → 388"
+        },
+        {
+          "texto": "Hoje vivem ali dois milhões e duzentas mil pessoas. Cerca de cem por quilômetro quadrado, já quatro vezes a média do Brasil.",
+          "legenda": "Hoje vivem ali 2,2 milhões de pessoas. Cerca de 100 por km², já 4 vezes a média do Brasil.",
+          "tela": "Sergipe real, com as luzes dos 75 municípios; barra 100 contra 24"
+        },
+        {
+          "texto": "Agora, a conta. Duzentos e três milhões de pessoas, divididas por vinte e um mil, novecentos e trinta e oito quilômetros quadrados.",
+          "legenda": "Agora, a conta. 203 milhões de pessoas, divididas por 21.938 km².",
+          "tela": "A CONTA NA TELA: 203.080.756 ÷ 21.938 = escrita passo a passo, com a fonte (IBGE, Censo 2022)"
+        },
+        {
+          "texto": "Dá nove mil, duzentas e cinquenta e sete pessoas por quilômetro quadrado. Noventa e duas vezes mais gente do que hoje.",
+          "legenda": "Dá 9.257 pessoas por km². 92 vezes mais gente do que hoje.",
+          "tela": "o resultado 9.257 cresce e fica no canto da tela pelo resto do vídeo"
+        },
+        {
+          "texto": "Para ter uma ideia do que é exagero de verdade: se fosse todo mundo só em Aracaju, a capital, seriam mais de um milhão de pessoas por quilômetro quadrado. Isso não cabe nem em pé.",
+          "legenda": "Para ter uma ideia do que é exagero de verdade: se fosse todo mundo só em Aracaju, a capital, seriam mais de 1 milhão de pessoas por km². Isso não cabe nem em pé.",
+          "tela": "A CONTA NA TELA: 203 milhões ÷ 182 km² = 1,1 milhão por km²; Aracaju estoura em vermelho e volta"
+        },
+        {
+          "texto": "Parece o fim do mundo. Mas guarda esse número: nove mil, duzentos e cinquenta e sete. Ele vai voltar no fim do dia.",
+          "legenda": "Parece o fim do mundo. Mas guarda esse número: 9.257. Ele vai voltar no fim do dia.",
+          "tela": "o número vai para um canto, como um lembrete"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "titulo": "7h15 · Onde todo mundo dorme",
+      "falas": [
+        {
+          "texto": "Antes de sair, uma pergunta prática: onde esse povo todo dorme? Precisaria encher Sergipe de arranha-céus?",
+          "tela": "um quarteirão em 3D esquemático, prédios subindo"
+        },
+        {
+          "texto": "Não precisaria. Os bairros mais apertados de São Paulo, como a República e a Bela Vista, têm mais de vinte e duas mil pessoas por quilômetro quadrado.",
+          "legenda": "Não precisaria. Os bairros mais apertados de São Paulo, como a República e a Bela Vista, têm mais de 22 mil pessoas por km².",
+          "tela": "mapa do centro de São Paulo; os dois distritos acendem"
+        },
+        {
+          "texto": "Se o Brasil inteiro vivesse como se vive na Bela Vista, caberia em menos da metade de Sergipe. A outra metade ficaria livre.",
+          "tela": "A CONTA NA TELA: 203 milhões ÷ 22.086 = 9.195 km² = 42% de Sergipe; metade do estado pinta de prédios, metade fica verde"
+        },
+        {
+          "texto": "E Aracaju tem um detalhe curioso. Em mil oitocentos e cinquenta e cinco, ela virou capital com as ruas desenhadas em xadrez, como um tabuleiro. Agora imagina esse tabuleiro se esticando pelo estado inteiro.",
+          "legenda": "E Aracaju tem um detalhe curioso. Em 1855, ela virou capital com as ruas desenhadas em xadrez, como um tabuleiro. Agora imagina esse tabuleiro se esticando pelo estado inteiro.",
+          "tela": "a grade de Aracaju se repete e se espalha por Sergipe"
+        }
+      ]
+    },
+    {
+      "id": "banho",
+      "titulo": "7h30 · O banho",
+      "falas": [
+        {
+          "texto": "Sete e meia, hora do banho. E aqui vem a dúvida de todo mundo que mora em cidade grande: vai ter água?",
+          "tela": "relógio 7:30; gotas caindo sobre Sergipe"
+        },
+        {
+          "texto": "Cada brasileiro usa, em média, cerca de cento e oitenta e quatro litros de água tratada por dia, segundo o Ministério das Cidades.",
+          "legenda": "Cada brasileiro usa, em média, cerca de 184 litros de água tratada por dia, segundo o Ministério das Cidades.",
+          "tela": "184 garrafas de um litro empilhadas ao lado de uma pessoa"
+        },
+        {
+          "texto": "Vezes duzentos e três milhões de pessoas. São uns quatrocentos e trinta mil litros saindo das torneiras a cada segundo, sem parar.",
+          "legenda": "Vezes 203 milhões de pessoas. São uns 430 mil litros saindo das torneiras a cada segundo, sem parar.",
+          "tela": "A CONTA NA TELA: 203 milhões × 184 L ÷ 86.400 s = 432 m³/s"
+        },
+        {
+          "texto": "Parece impossível. Mas Sergipe tem um vizinho gigante: o rio São Francisco, que termina bem na divisa com Alagoas. A vazão média dele é de cerca de dois mil, oitocentos e cinquenta metros cúbicos por segundo.",
+          "legenda": "Parece impossível. Mas Sergipe tem um vizinho gigante: o rio São Francisco, que termina bem na divisa com Alagoas. A vazão média dele é de cerca de 2.850 m³/s.",
+          "tela": "o São Francisco se desenha de Minas até a foz, entre Sergipe e Alagoas"
+        },
+        {
+          "texto": "O Brasil inteiro tomando banho em Sergipe usaria uns quinze por cento do Velho Chico. A água existe.",
+          "legenda": "O Brasil inteiro tomando banho em Sergipe usaria uns 15% do Velho Chico. A água existe.",
+          "tela": "barra do rio com 15% pintado"
+        },
+        {
+          "texto": "O problema é outro: hoje, a bacia inteira do São Francisco tira só trinta e um metros cúbicos por segundo para abastecer cidades. Seria preciso catorze vezes mais cano, mais estação de tratamento, mais bomba. É uma obra gigantesca.",
+          "legenda": "O problema é outro: hoje, a bacia inteira do São Francisco tira só 31 m³/s para abastecer cidades. Seria preciso 14 vezes mais cano, mais estação de tratamento, mais bomba. É uma obra gigantesca.",
+          "tela": "A CONTA NA TELA: 432 ÷ 31,3 = 14 vezes; canos se multiplicando"
+        }
+      ]
+    },
+    {
+      "id": "transito",
+      "titulo": "8h · O trânsito",
+      "falas": [
+        {
+          "texto": "Oito horas. Todo mundo sai para trabalhar ao mesmo tempo. Se você mora em cidade grande, conhece essa cena.",
+          "tela": "relógio 8:00; linhas de movimento cruzando Sergipe"
+        },
+        {
+          "texto": "A cidade de São Paulo tem onze milhões e meio de moradores. Essa Sergipe teria quase dezoito cidades de São Paulo, num território catorze vezes maior.",
+          "legenda": "A cidade de São Paulo tem 11,5 milhões de moradores. Essa Sergipe teria quase 18 cidades de São Paulo, num território 14 vezes maior.",
+          "tela": "o contorno da cidade de São Paulo carimbado dentro de Sergipe, lado a lado, 14 vezes"
+        },
+        {
+          "texto": "Ou seja: imagina São Paulo, com a mesma correria e o mesmo engarrafamento, esticada por quase todo o estado.",
+          "tela": "mancha urbana contínua cobrindo Sergipe"
+        },
+        {
+          "texto": "O metrô de São Paulo, o maior do país, carregou quase novecentos milhões de passageiros em dois mil e vinte e cinco. Dá uns dois milhões e meio por dia. Para levar todo mundo dessa Sergipe uma única vez, seriam precisos mais de oitenta metrôs de São Paulo.",
+          "legenda": "O metrô de São Paulo, o maior do país, carregou quase 900 milhões de passageiros em 2025. Dá uns 2,5 milhões por dia. Para levar todo mundo dessa Sergipe uma única vez, seriam precisos mais de 80 metrôs de São Paulo.",
+          "tela": "A CONTA NA TELA: 892,7 milhões ÷ 365 = 2,45 milhões por dia; 203 milhões ÷ 2,45 milhões = 83 metrôs; 83 mapas do metrô empilhados"
+        },
+        {
+          "texto": "O problema dessa cidade não seria espaço. Seria o mesmo de qualquer metrópole: todo mundo querendo ir para o mesmo lugar, na mesma hora.",
+          "tela": "setas convergindo para um mesmo ponto, congestionando"
+        }
+      ]
+    },
+    {
+      "id": "almoco",
+      "titulo": "12h · O almoço",
+      "falas": [
+        {
+          "texto": "Meio-dia. Duzentos e três milhões de pratos na mesa. De onde vem essa comida?",
+          "legenda": "Meio-dia. 203 milhões de pratos na mesa. De onde vem essa comida?",
+          "tela": "relógio 12:00; um prato no centro de Sergipe"
+        },
+        {
+          "texto": "De Sergipe, não. As lavouras e pastagens do Brasil ocupam mais de dois milhões de quilômetros quadrados, segundo o Censo Agropecuário. São umas cem Sergipes.",
+          "legenda": "De Sergipe, não. As lavouras e pastagens do Brasil ocupam mais de 2,2 milhões de km², segundo o Censo Agropecuário. São umas 100 Sergipes.",
+          "tela": "100 Sergipes verdes se espalhando pelo Centro-Oeste, Sul e Matopiba (esquema)"
+        },
+        {
+          "texto": "Então o resto do país não ficaria vazio de verdade. Viraria fazenda, estrada e caminhão, tudo trabalhando para alimentar uma única cidade gigante.",
+          "tela": "rotas de caminhão convergindo para Sergipe"
+        },
+        {
+          "texto": "Antes de seguir, me responde uma coisa nos comentários: você toparia morar nessa Sergipe lotada? Sim ou não, e por quê.",
+          "tela": "pergunta para comentário, no meio do vídeo"
+        }
+      ]
+    },
+    {
+      "id": "volta",
+      "titulo": "18h · A volta para casa",
+      "falas": [
+        {
+          "texto": "Seis da tarde. Você volta para casa, cansado e espremido. E chegou a hora de responder à pergunta do começo.",
+          "tela": "relógio 18:00; o número 9.257 volta do canto para o centro"
+        },
+        {
+          "texto": "Lembra do número? Nove mil, duzentas e cinquenta e sete pessoas por quilômetro quadrado.",
+          "legenda": "Lembra do número? 9.257 pessoas por km².",
+          "tela": "9.257 grande"
+        },
+        {
+          "texto": "A cidade de São Paulo tem sete mil e quinhentas. A Sergipe lotada seria só uns vinte e três por cento mais apertada do que São Paulo já é hoje.",
+          "legenda": "A cidade de São Paulo tem 7.500. A Sergipe lotada seria só uns 23% mais apertada do que São Paulo já é hoje.",
+          "tela": "barras: São Paulo 7.528, Sergipe lotada 9.257"
+        },
+        {
+          "texto": "E tem gente que já vive pior. Taboão da Serra, colada em São Paulo, tem mais de treze mil e quatrocentas pessoas por quilômetro quadrado. É a cidade mais densa do Brasil.",
+          "legenda": "E tem gente que já vive pior. Taboão da Serra, colada em São Paulo, tem mais de 13.400 pessoas por km². É a cidade mais densa do Brasil.",
+          "tela": "o anel misterioso da abertura ganha nome: Taboão da Serra; barra 13.417 passa a da Sergipe lotada"
+        },
+        {
+          "texto": "Essa é a pegadinha. Tem brasileiro que hoje, de verdade, vive mais apertado do que viveria o Brasil inteiro dentro de Sergipe.",
+          "tela": "Taboão e Sergipe lado a lado, na mesma escala de cor"
+        },
+        {
+          "texto": "Se essa Sergipe fosse uma cidade, seria só a sétima mais densa do país, logo acima de Olinda. Lá fora, ela viraria uma espécie de Singapura do tamanho de Sergipe, com trinta e três vezes mais gente. E ainda teria só um terço da densidade de Manhattan.",
+          "legenda": "Se essa Sergipe fosse uma cidade, seria só a sétima mais densa do país, logo acima de Olinda. Lá fora, ela viraria uma espécie de Singapura do tamanho de Sergipe, com 33 vezes mais gente. E ainda teria só um terço da densidade de Manhattan.",
+          "tela": "ranking dos 7 municípios mais densos; depois barras com Hong Kong, Singapura, Sergipe lotada, Macau e Manhattan"
+        }
+      ]
+    },
+    {
+      "id": "vizinhas",
+      "titulo": "19h · As cidades que já vivem assim",
+      "falas": [
+        {
+          "texto": "Agora repare onde ficam as cidades mais apertadas do Brasil. Taboão da Serra, Diadema, São João de Meriti, Osasco, Carapicuíba, São Caetano do Sul.",
+          "tela": "as seis cidades acendem uma a uma no mapa; zoom revela que todas estão coladas em São Paulo e no Rio"
+        },
+        {
+          "texto": "Nenhuma delas é capital. Todas ficam coladas em São Paulo ou no Rio de Janeiro.",
+          "tela": "linhas de deslocamento saindo das seis cidades para o centro de São Paulo e do Rio (esquema)"
+        },
+        {
+          "texto": "Taboão da Serra tem duzentos e setenta e três mil moradores em vinte quilômetros quadrados. Caberia nove vezes dentro de Aracaju.",
+          "legenda": "Taboão da Serra tem 273 mil moradores em 20 km². Caberia nove vezes dentro de Aracaju.",
+          "tela": "A CONTA NA TELA: 273.542 ÷ 20,4 km² = 13.417 por km²; o contorno de Taboão ao lado do contorno de Sergipe, na mesma escala; contorno de Taboão encaixado 9 vezes em Aracaju (182 km² ÷ 20,4 km²)"
+        },
+        {
+          "texto": "E tem uma surpresa no Nordeste: Fortaleza é mais apertada do que a cidade de São Paulo. São sete mil, setecentas e setenta e cinco pessoas por quilômetro quadrado, contra sete mil, quinhentas e vinte e oito.",
+          "legenda": "E tem uma surpresa no Nordeste: Fortaleza é mais apertada do que a cidade de São Paulo. São 7.775 pessoas por km², contra 7.528.",
+          "tela": "Fortaleza acende; barras Fortaleza 7.776 e São Paulo 7.528"
+        },
+        {
+          "texto": "Ou seja, o aperto do Brasil não está onde a gente imagina. Está nas bordas das metrópoles e em capitais que cresceram muito em pouco espaço.",
+          "tela": "o mapa de luzes com as dez cidades mais densas marcadas por anéis"
+        },
+        {
+          "id": "opiniao",
+          "autor": true,
+          "texto": "Aqui entra a opinião do autor, gravada na voz dele, sobre viver apertado em cidade grande.",
+          "sugestao": "Uma ou duas frases suas, faladas como conversa. Por exemplo: o que você sentiu ao descobrir que a Sergipe lotada é só um pouco mais apertada que a sua cidade, ou como é o aperto onde você mora. Não leia: conte.",
+          "tela": "mapa parado, sem texto, com o seu nome discreto no canto: [AUTOR]"
+        }
+      ]
+    },
+    {
+      "id": "noite",
+      "titulo": "22h · O país lá fora",
+      "falas": [
+        {
+          "texto": "Dez da noite. Visto do alto, o Brasil seria um mapa quase todo escuro. Trezentas e oitenta e sete Sergipes apagadas, e uma só acesa.",
+          "legenda": "Dez da noite. Visto do alto, o Brasil seria um mapa quase todo escuro. 387 Sergipes apagadas, e uma só acesa.",
+          "tela": "o país apagado, Sergipe incandescente, a grade de 388 Sergipes some"
+        },
+        {
+          "texto": "Mas aqui está o ponto cego deste mapa. Hoje, somando todas as cidades do Brasil, a área urbanizada inteira dá mais ou menos duas Sergipes, segundo o MapBiomas.",
+          "legenda": "Mas aqui está o ponto cego deste mapa. Hoje, somando todas as cidades do Brasil, a área urbanizada inteira dá mais ou menos 2 Sergipes, segundo o MapBiomas.",
+          "tela": "as 5.570 luzes voltam para os seus lugares; ao lado, duas Sergipes que somam a área urbana do país"
+        },
+        {
+          "texto": "Ou seja, a gente já vive espremido num pedacinho do país. Só que espalhado em milhares de pontos, em vez de um só.",
+          "tela": "o mapa real de luzes do Brasil, como no início do canal"
+        },
+        {
+          "texto": "E o contrário? Se os mesmos duzentos e três milhões fossem morar só no Amazonas, o maior estado, seriam cento e trinta pessoas por quilômetro quadrado. Um pouco mais do que Sergipe tem hoje.",
+          "legenda": "E o contrário? Se os mesmos 203 milhões fossem morar só no Amazonas, o maior estado, seriam 130 pessoas por km². Um pouco mais do que Sergipe tem hoje.",
+          "tela": "A CONTA NA TELA: 203 milhões ÷ 1.559.256 km² = 130; o Amazonas acende inteiro, fraco"
+        },
+        {
+          "texto": "E se fosse em Roraima? Seriam novecentas e oito pessoas por quilômetro quadrado. Ainda menos apertado que Bangladesh, um dos países mais densos do mundo.",
+          "legenda": "E se fosse em Roraima? Seriam 908 pessoas por km². Ainda menos apertado que Bangladesh, um dos países mais densos do mundo.",
+          "tela": "A CONTA NA TELA: 203 milhões ÷ 223.645 km² = 908; Roraima acende; barra com Bangladesh (cerca de 1.100 a 1.350, conforme a fonte)"
+        }
+      ]
+    },
+    {
+      "id": "fecho",
+      "titulo": "",
+      "falas": [
+        {
+          "id": "fecho",
+          "autor": true,
+          "texto": "O Brasil não tem pouco espaço. Tem muita gente querendo o mesmo pedaço.",
+          "sugestao": "Grave esta frase (ou a sua versão dela) com a sua voz. É o fecho do vídeo.",
+          "tela": "o mapa de luzes; a frase escrita, devagar"
+        },
+        {
+          "texto": "E você? Qual foi o lugar mais apertado onde já morou? Conta aqui nos comentários.",
+          "tela": "pergunta final"
+        },
+        {
+          "texto": "No próximo vídeo, a gente vai para o lado oposto deste mapa: a metade do Brasil que é quase vazia. E por que ela continua assim.",
+          "tela": "o Norte escuro no mapa, ponte para o vídeo 'Por que quase metade do Brasil é tão vazia?'; tela final limpa"
+        }
+      ]
+    }
+  ]
+}
