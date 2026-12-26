@@ -5,7 +5,8 @@
   "falas": [
     {
       "inicio": 1.2,
-      "texto": "Cada ponto de luz neste mapa são dez mil brasileiros. Repare onde a luz quase não chega."
+      "texto": "Cada ponto de luz neste mapa são dez mil brasileiros. Repare onde a luz quase não chega.",
+      "legenda": "Cada ponto de luz neste mapa são 10 mil brasileiros. Repare onde a luz quase não chega."
     },
     {
       "inicio": 9.3,
@@ -13,11 +14,13 @@
     },
     {
       "inicio": 16.9,
-      "texto": "A Região Norte ocupa quarenta e cinco por cento do território. Mas tem só oito e meio por cento da população."
+      "texto": "A Região Norte ocupa quarenta e cinco por cento do território. Mas tem só oito e meio por cento da população.",
+      "legenda": "A Região Norte ocupa 45% do território. Mas tem só 8,5% da população."
     },
     {
       "inicio": 25.9,
-      "texto": "No Norte, são menos de cinco pessoas por quilômetro quadrado. No Sudeste, são quase noventa e duas."
+      "texto": "No Norte, são menos de cinco pessoas por quilômetro quadrado. No Sudeste, são quase noventa e duas.",
+      "legenda": "No Norte, são menos de 5 pessoas por km². No Sudeste, são quase 92."
     },
     {
       "inicio": 34.9,
@@ -29,7 +32,8 @@
     },
     {
       "inicio": 52.4,
-      "texto": "Mas vazio no mapa não é vazio de gente. Mais de dezessete milhões de pessoas vivem ali."
+      "texto": "Mas vazio no mapa não é vazio de gente. Mais de dezessete milhões de pessoas vivem ali.",
+      "legenda": "Mas vazio no mapa não é vazio de gente. Mais de 17 milhões de pessoas vivem ali."
     },
     {
       "inicio": 60.0,

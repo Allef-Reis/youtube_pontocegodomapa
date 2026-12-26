@@ -17,8 +17,9 @@ O tema do roteiro 1 já foi feito por vários canais, por isso não abre a séri
 
 ## Próximos passos
 
-- [ ] Criar o canal e garantir o @
-- [ ] Logo e banner
+- [x] Criar o canal e garantir o @
+- [x] Logo e banner
+- [ ] Verificar o telefone no Studio (libera miniatura personalizada)
 - [ ] Narração completa do vídeo das Sete Quedas, com fatos conferidos
 - [ ] Mapas, voz e montagem do vídeo das Sete Quedas
 - [ ] Segundo vídeo pronto antes de publicar o primeiro
