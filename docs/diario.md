@@ -27,6 +27,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 | Vídeo 00 (piloto, trecho de 1 min) | Publicado como **público** em 26/12. Recomendação pendente: deixar não listado. |
 | Vídeo 01, Sete Quedas | **Publicado** em 27/12 com o arquivo novo (malha do IBGE, título "Mais água que o Niágara..."). |
 | Vídeo 02, Sergipe | Vídeo pronto com a malha do IBGE, voz Alex nas falas do autor. Falta o autor gravar `opiniao` e `fecho`. |
+| Vídeo 03, cidades que viraram lago | Vídeo pronto e conferido (8min35s, -14,0 LUFS), capa A e kit de publicação. Voz Alex nas falas do autor; falta gravar `opiniao` e `fecho` até 07/01. |
 | Skills do projeto | As 10 criadas em `.claude/skills/`: checagem-fatos, embalagem-ctr, radar-pauta, roteiro-ppp, anti-molde, mapa-animado, audio-narracao, kit-publicacao, derivar-shorts, pos-analise-48h. |
 | Cronograma | `docs/cronograma.md`: longo a cada 15 dias (domingo 11h), próximo em 10/01 (vídeo 02). Radar de tendências às segundas. |
 | Motor | Voo de van Wijk, curvas cúbica e quíntica, contador com algarismos fixos, volume em duas passagens, dicionário de pronúncia comum. |
@@ -237,6 +238,22 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - Fora do vídeo: "maior lago artificial" (depende do critério), soma nacional de deslocados, nome atual da empresa, números de irrigação.
 - A pergunta do meio foi reescrita porque repetia a construção do vídeo 01 ("Antes de seguir: você..."), achada pela anti-molde.
 
+### Noite: mapas, trilha, capa e render do vídeo 03 (commit `6a051aa`)
+
+**O que foi feito**
+- `dados/baixar_cidades_lagos.py`: contornos dos lagos e rios no OSM (Sobradinho, Cocorobó, Itá, Itaparica, Igaratá, Castanhão), o Vaza-Barris e os blocos de ocorrência de água do JRC.
+- `preparar.py`: sedes antigas de Sobradinho no leito antigo do rio, à distância do IBGE (erro de 0 a 1 km; 4,7 km em Pilão Arcado); contornos do lago por limiar do JRC; série diária da ANA; barragem.
+- `filme.py`: 49 quadros de teste e 35 quadros do arquivo final conferidos. Voo de van Wijk e contador do motor usados pela primeira vez.
+- `trilha.py` (Ré dórico, 72 bpm, rumor de água que abafa quando a água cobre a cidade, gotas na seca), `capa.py` (capa A, conferida em tamanho de celular) e `publicacao.md` (capítulos dos tempos reais, 19 fontes, créditos).
+- Arquivo final: `saida/cidades-que-viraram-lago.mp4`, 8min35s, 1080p30, -14,0 LUFS; legenda com 113 blocos.
+
+**Decisões**
+- Canudos atual: medido no mapa, fica a 0,2 km da água e 2,6 km das ruínas. A frase "a uns dez quilômetros" saiu da narração; o vídeo usa a medida.
+- Lago cheio e lago de 2015 vêm do mesmo dado (JRC), para os dois contornos serem comparáveis. O de 2015 é o limiar que dá os 1.184 km² do ONS (97,9 %). Na tela: "simulação"; os números da conta são os do ONS.
+- Os 139 Cocorobós viram quadrados num painel, não carimbos no lago: a conta é de volume e carimbar área daria outro número (cerca de 187).
+- Torres de Itá, torre de Petrolândia e cidade velha de Jaguaribara não têm posição publicada: aparecem como texto e desenho no painel, sem ponto inventado no mapa.
+- Comentário fixado sem atribuir sentimento ao autor; "a mudança mais longa" restrita às quatro de Sobradinho (só elas têm distância).
+
 ---
 
 ## Pendências em aberto
@@ -259,9 +276,11 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [x] Shorts do vídeo 01 (27/12).
 - [x] Ajustes de áudio e de câmera no motor (27/12).
 - [x] As outras 7 skills (27/12).
-- [ ] Usar o voo de van Wijk e o contador no vídeo 03.
+- [x] Usar o voo de van Wijk e o contador no vídeo 03 (27/12).
 - [x] Embalagem do vídeo 03 aprovada (27/12).
 - [x] Vídeo 03: checagem de fatos e roteiro (27/12).
-- [ ] Vídeo 03: mapas, trilha, capa e render (depois das gravações do autor, ou com a voz Alex no lugar).
+- [x] Vídeo 03: mapas, trilha, capa e render com a voz Alex no lugar (27/12).
+- [ ] Vídeo 03: refazer com as gravações do autor (`montar.py ... --voz`) e atualizar os capítulos.
+- [ ] Derivar de 2 a 3 Shorts do vídeo 03.
 - [ ] Ler o radar toda segunda e decidir (a tarefa do Windows "PontoCegoDoMapa - Radar de tendencias" roda o script às 8h; se o computador estiver desligado, roda quando ligar).
 - [ ] Reordenar a pauta conforme o relatório de canais de referência, com aprovação do autor.
