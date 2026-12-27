@@ -212,6 +212,17 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - Primeiro radar (27/12): cheia histórica do Rio Dourados e do Rio Paraguai em MS, com rompimento de barragem; "tsunami meteorológico" em Santa Catarina; Cuba e a fronteira de Roraima. A cheia bate com o roteiro 15, candidato a antecipar. Nada checado ainda: manchete é pista, não fato.
 - Primeiros testes do radar acharam erros, corrigidos: "para" lido como "Pará" (comparação sem acento), nome de jornal contando como lugar, cruzamento com a pauta frouxo demais.
 
+### Noite: embalagem do vídeo 03
+
+**O que foi feito**
+- Concorrência levantada (`videos/03-cidades-debaixo-dagua/concorrencia.md`): tema quente, sem dono e cheio de clones. Seis vídeos de canais pequenos sem rosto passaram de 100 mil views entre agosto e novembro; cerca de 30 cópias do último mês ficaram abaixo de 1.000. Ninguém mostra o mapa único com todas as sedes cobertas e onde cada cidade foi parar.
+- Primeira checagem dos números da embalagem: as 4 sedes cobertas por Sobradinho estão firmes; os deslocados divergem (72 mil pelos movimentos sociais, 59.265 pela Chesf); "maior lago artificial" depende de área ou volume.
+
+**Decisões**
+- **Aprovados pelo autor:** título "Onde foram parar as cidades que viraram lago? (Sobradinho e Canudos)" e capa A, "MUDARAM DE LUGAR". Reservas: título "Fui procurar no mapa as cidades que mudaram de endereço" e capa B, "A VELHA FICOU LÁ".
+- Série renomeada para "O que a água cobriu": "afogou" e "engoliu" são fórmulas dos concorrentes, e "afogou" já está no título do vídeo 01.
+- Números que divergem não entram na capa nem no título; no vídeo, aparecem com as duas fontes.
+
 ---
 
 ## Pendências em aberto
@@ -234,6 +245,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [x] Ajustes de áudio e de câmera no motor (27/12).
 - [x] As outras 7 skills (27/12).
 - [ ] Usar o voo de van Wijk e o contador no vídeo 03.
-- [ ] 28/12: embalagem do vídeo 03 (cidades debaixo d'água) para o autor aprovar.
+- [x] Embalagem do vídeo 03 aprovada (27/12).
+- [ ] Vídeo 03: checagem de fatos (lista oficial das sedes cobertas), roteiro e falas [AUTOR] para o autor gravar até 07/01.
 - [ ] Ler o radar toda segunda e decidir (a tarefa do Windows "PontoCegoDoMapa - Radar de tendencias" roda o script às 8h; se o computador estiver desligado, roda quando ligar).
 - [ ] Reordenar a pauta conforme o relatório de canais de referência, com aprovação do autor.

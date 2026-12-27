@@ -30,15 +30,15 @@ Ordem proposta a partir do relatório `reports/Canais de referência e skills.md
 
 | # | Estreia (dom) | Vídeo | Roteiro | Série ou frente | Embalagem | Gravar | Situação |
 |---|---|---|---|---|---|---|---|
-| 01 | 27/12/2026 | Mais água que o Niágara: a cachoeira que o Brasil afogou (Sete Quedas) | 21 | O Brasil que a água engoliu | ok | ok | **Publicado** |
+| 01 | 27/12/2026 | Mais água que o Niágara: a cachoeira que o Brasil afogou (Sete Quedas) | 21 | O que a água cobriu | ok | ok | **Publicado** |
 | 02 | 10/01/2027 | Coloquei 203 milhões de brasileiros no menor estado do país | 30 | E se... com a conta | ok | até 06/01 | Pronto, faltam as 2 falas do autor |
-| 03 | 24/01/2027 | As cidades brasileiras que estão debaixo d'água | 27 | O Brasil que a água engoliu | 28/12 | 07/01 | A começar |
+| 03 | 24/01/2027 | Onde foram parar as cidades que viraram lago? (Sobradinho e Canudos) | 27 | O que a água cobriu | ok | 07/01 | Embalagem aprovada em 27/12; próximo: fatos e roteiro |
 | 04 | 07/02/2027 | O menor e o maior município do Brasil (tema novo) | novo | Brasil em números do IBGE | 11/01 | 21/01 | Pauta |
 | 05 | 21/02/2027 | Noronha fica perto do RN. Por que é de Pernambuco? | 16 | Brasil oceânico | 25/01 | 04/02 | Pauta |
 | 06 | 07/03/2027 | A França faz fronteira com o Brasil | 23 | Fronteiras estranhas | 08/02 | 18/02 | Pauta |
 | 07 | 21/03/2027 | Municípios dentro de outros: enclaves e exclaves do Brasil (tema novo) | novo | Fronteiras estranhas | 22/02 | 04/03 | Pauta |
 | 08 | 04/04/2027 | Quem disse que metade do Brasil está vazia? | 1 | Brasil em números do IBGE | 08/03 | 18/03 | Pauta (reaproveita o piloto; ângulo novo, o tema é concorrido) |
-| 09 | 18/04/2027 | O lugar que some debaixo d'água todo ano | 15 | O Brasil que a água engoliu | 22/03 | 01/04 | Pauta (o radar de 27/12 já mostra cheia no Rio Paraguai: candidato a antecipar) |
+| 09 | 18/04/2027 | O lugar que some debaixo d'água todo ano | 15 | O que a água cobriu | 22/03 | 01/04 | Pauta (o radar de 27/12 já mostra cheia no Rio Paraguai: candidato a antecipar) |
 | 10 | 02/05/2027 | Os dois vizinhos que o Brasil não tem | 24 | Fronteiras estranhas | 05/04 | 15/04 | Pauta |
 | 11 | 16/05/2027 | O rio que foge do mar | 9 | Rios do avesso | 19/04 | 29/04 | Pauta |
 | 12 | 30/05/2027 | Quando o Uruguai era Brasil | 22 | Fronteiras estranhas | 03/05 | 13/05 | Pauta |
