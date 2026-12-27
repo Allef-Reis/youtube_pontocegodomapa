@@ -1,6 +1,6 @@
 # Roteiro: Onde foram parar as cidades que viraram lago? (Sobradinho e Canudos)
 
-Narração de rascunho: 8:12; com a tela final de 20 s: **8:32**.
+Narração de rascunho: 8:14; com a tela final de 20 s: **8:34**.
 
 | Tempo | Capítulo | Falas |
 |---|---|---|
@@ -9,9 +9,9 @@ Narração de rascunho: 8:12; com a tela final de 20 s: **8:32**.
 | 1:25 | Sobradinho: quatro cidades de uma vez | 9 |
 | 2:59 | 2015: o lago devolve | 6 |
 | 3:52 | Canudos: a cidade que acabou duas vezes | 9 |
-| 5:42 | As torres que ficaram de fora | 7 |
-| 6:51 | A conta da luz | 6 |
-| 7:48 | Fecho | 3 |
+| 5:44 | As torres que ficaram de fora | 7 |
+| 6:53 | A conta da luz | 6 |
+| 7:50 | Fecho | 3 |
 
 ## 0:01 · Abertura
 
@@ -111,8 +111,8 @@ Mas Canudos voltou. Uma vila nova cresceu no mesmo vale. E aí veio a segunda ve
 O governo federal, pelo DNOCS, represou o rio Vaza-Barris para fazer o açude de Cocorobó. A obra durou de 1951 a 1968. Em março de 1969, o açude estava cheio, e a segunda Canudos estava debaixo d'água.
 *Tela:* relógio 1951 → 1969; a água do açude (contorno OSM) cobre os pontos da vila
 
-Um detalhe para a minha conta: naquela época, Canudos era um distrito, sem prefeitura própria. Por isso ela não está entre as 24. A Canudos de hoje fica a uns 10 km dali e só virou município em 1985.
-*Tela:* seta da vila submersa até a Canudos atual (10 km); selo 'distrito' riscado e 'município, 1985'
+Um detalhe para a minha conta: naquela época, Canudos era um distrito, sem prefeitura própria. Por isso ela não está entre as 24. A Canudos de hoje fica na beira do mesmo açude, a menos de 3 km das ruínas, e só virou município em 1985.
+*Tela:* seta das ruínas submersas até a Canudos atual, na margem (2,6 km); selo 'distrito' riscado e 'município, 1985'
 
 E a conta: Cocorobó guarda 245 milhões de m³. Sobradinho guarda 34 bilhões. Cabem uns 139 Cocorobós dentro de Sobradinho. Para cobrir uma cidade, não precisa de um lago gigante.
 *Tela:* A CONTA: 34,1 bilhões m³ ÷ 245 milhões m³ = 139; o contorno de Cocorobó carimbado em grade dentro de Sobradinho
@@ -123,7 +123,7 @@ Nas secas fortes, as ruínas da igreja antiga saem da água. Há registros em 19
 Euclides da Cunha registrou, em Os Sertões, uma das profecias que circulavam no arraial: o sertão ia virar praia. A frase ficou famosa de outro jeito, o sertão vai virar mar. Em Canudos, e depois em Sobradinho, ela virou quase literal.
 *Tela:* a frase escrita devagar sobre o açude; depois, o mesmo texto sobre Sobradinho
 
-## 5:42 · As torres que ficaram de fora
+## 5:44 · As torres que ficaram de fora
 
 E as outras cidades da lista? Muitas deixaram um sinal na água.
 *Tela:* volta ao mapa do Brasil com os 24 pontos
@@ -146,7 +146,7 @@ Em Jaguaribara, no Ceará, as estruturas da cidade velha emergiram do Castanhão
 E em Itacuruba, em Pernambuco, não sobrou nada. É a única dessas cidades do São Francisco que não deixou ruína nenhuma.
 *Tela:* zoom em Itacuruba; o ponto apaga sem deixar anel
 
-## 6:51 · A conta da luz
+## 6:53 · A conta da luz
 
 Fica a pergunta: valeu a pena? A conta tem dois lados, e eu vou fazer os dois.
 *Tela:* a balança: luz de um lado, casas do outro; o lago de Sobradinho ao fundo
@@ -166,7 +166,7 @@ Só que conta de divisão não paga mudança. Em 2023, quase 50 anos depois, fam
 A luz chegou para milhões. O preço foi pago por algumas dezenas de milhares, de uma vez só.
 *Tela:* as luzes do Nordeste acesas; os 4 pontos velhos no fundo do lago, apagados
 
-## 7:48 · Fecho
+## 7:50 · Fecho
 
 **[AUTOR: grave `autor/fecho`]** Texto sugerido: "Uma cidade pode mudar de endereço. A memória nem sempre vai junto."
 > Grave esta frase (ou a sua versão dela) com a sua voz. É o fecho do vídeo.
@@ -190,7 +190,7 @@ Sobradinho, no norte da Bahia. A obra da barragem começou em mil novecentos e s
 
 Agora, pula para dois mil e quinze. Uma seca longa no São Francisco, e o lago começa a recuar. No dia dois de dezembro, o reservatório chegou a um vírgula zero três por cento do volume útil. É o menor número da série que a Agência Nacional de Águas tem desde mil novecentos e oitenta. A água que cobria cerca de quatro mil quilômetros quadrados passou a cobrir uns mil e duzentos. Menos de um terço. E aí, depois de quase quarenta anos, as ruínas da Casa Nova velha apareceram de novo. Em Remanso, a margem recuou uns sete quilômetros e mostrou o cais antigo. E dois anos depois, de novo: em novembro de dois mil e dezessete, o lago voltou a menos de dois por cento. Uma pergunta rápida: na sua família, tem alguma história de mudança forçada por uma obra assim? Deixa escrito aqui embaixo.
 
-Agora, a cidade do título que nem entrou na minha conta: Canudos. No fim do século dezenove, no sertão da Bahia, havia um arraial chamado Belo Monte, que o país conheceu como Canudos. Entre mil oitocentos e noventa e seis e noventa e sete, o Exército mandou quatro expedições contra ele. A guerra terminou em outubro de noventa e sete, com o arraial queimado. Os mortos são estimados entre vinte e vinte e cinco mil. Ninguém contou de verdade. Mas Canudos voltou. Uma vila nova cresceu no mesmo vale. E aí veio a segunda vez. O governo federal, pelo DNOCS, represou o rio Vaza-Barris para fazer o açude de Cocorobó. A obra durou de mil novecentos e cinquenta e um a sessenta e oito. Em março de sessenta e nove, o açude estava cheio, e a segunda Canudos estava debaixo d'água. Um detalhe para a minha conta: naquela época, Canudos era um distrito, sem prefeitura própria. Por isso ela não está entre as vinte e quatro. A Canudos de hoje fica a uns dez quilômetros dali e só virou município em mil novecentos e oitenta e cinco. E a conta: Cocorobó guarda duzentos e quarenta e cinco milhões de metros cúbicos. Sobradinho guarda trinta e quatro bilhões. Cabem uns cento e trinta e nove Cocorobós dentro de Sobradinho. Para cobrir uma cidade, não precisa de um lago gigante. Nas secas fortes, as ruínas da igreja antiga saem da água. Há registros em mil novecentos e noventa e sete e em dois mil e treze. Euclides da Cunha registrou, em Os Sertões, uma das profecias que circulavam no arraial: o sertão ia virar praia. A frase ficou famosa de outro jeito, o sertão vai virar mar. Em Canudos, e depois em Sobradinho, ela virou quase literal.
+Agora, a cidade do título que nem entrou na minha conta: Canudos. No fim do século dezenove, no sertão da Bahia, havia um arraial chamado Belo Monte, que o país conheceu como Canudos. Entre mil oitocentos e noventa e seis e noventa e sete, o Exército mandou quatro expedições contra ele. A guerra terminou em outubro de noventa e sete, com o arraial queimado. Os mortos são estimados entre vinte e vinte e cinco mil. Ninguém contou de verdade. Mas Canudos voltou. Uma vila nova cresceu no mesmo vale. E aí veio a segunda vez. O governo federal, pelo DNOCS, represou o rio Vaza-Barris para fazer o açude de Cocorobó. A obra durou de mil novecentos e cinquenta e um a sessenta e oito. Em março de sessenta e nove, o açude estava cheio, e a segunda Canudos estava debaixo d'água. Um detalhe para a minha conta: naquela época, Canudos era um distrito, sem prefeitura própria. Por isso ela não está entre as vinte e quatro. A Canudos de hoje fica na beira do mesmo açude, a menos de três quilômetros das ruínas, e só virou município em mil novecentos e oitenta e cinco. E a conta: Cocorobó guarda duzentos e quarenta e cinco milhões de metros cúbicos. Sobradinho guarda trinta e quatro bilhões. Cabem uns cento e trinta e nove Cocorobós dentro de Sobradinho. Para cobrir uma cidade, não precisa de um lago gigante. Nas secas fortes, as ruínas da igreja antiga saem da água. Há registros em mil novecentos e noventa e sete e em dois mil e treze. Euclides da Cunha registrou, em Os Sertões, uma das profecias que circulavam no arraial: o sertão ia virar praia. A frase ficou famosa de outro jeito, o sertão vai virar mar. Em Canudos, e depois em Sobradinho, ela virou quase literal.
 
 E as outras cidades da lista? Muitas deixaram um sinal na água. Em Itá, em Santa Catarina, a cidade foi refeita num terreno mais alto e inaugurada em mil novecentos e noventa e seis. As duas torres da igreja velha ficam sempre fora d'água. Viraram cartão-postal. Em Petrolândia, em Pernambuco, a torre da igreja aparece quando o lago de Itaparica baixa. E Itaparica não levou só Petrolândia. Levou também Itacuruba e Rodelas. Pelo plano de desocupação da própria Chesf, de mil novecentos e oitenta e cinco, foram cerca de quarenta mil pessoas. Em Igaratá, em São Paulo, a seca de dois mil e quinze deixou a represa trinta metros abaixo do nível. Voltaram a aparecer a igreja, a rua principal e a praça. Em Jaguaribara, no Ceará, as estruturas da cidade velha emergiram do Castanhão em dois mil e vinte e um. A cidade nova fica a cinquenta ou sessenta quilômetros, depende de quem mede. E em Itacuruba, em Pernambuco, não sobrou nada. É a única dessas cidades do São Francisco que não deixou ruína nenhuma.
 

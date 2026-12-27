@@ -43,7 +43,7 @@ Situação: **firme** (fonte oficial ou acadêmica), **divergente** (fontes disc
 | Mortos entre 20 e 25 mil, sem contagem | 20 a 25 mil | idem e `pesquisa/sobradinho_canudos.md` | estimativa (o vídeo diz) |
 | Uma vila nova cresceu no mesmo vale e foi coberta pelo açude | — | [DNOCS](https://www.gov.br/dnocs/pt-br/assuntos/nossas-historias/acude-cocorobo-na-bahia-se-entrelaca-com-a-historia-de-canudos) | firme |
 | Cocorobó: obra de 1951 a 1968; cheio em março de 1969 | — | DNOCS; [UNEB, folder 50 anos](https://agenciadecomunicacao.uneb.br/wp-content/uploads/2019/03/Folder-Acude-50-Anos.pdf) | firme |
-| Canudos era distrito (de Euclides da Cunha); a Canudos atual fica a ~10 km e é município desde 1985 | 25/02/1985 | [IBGE, histórico de Canudos](https://biblioteca.ibge.gov.br/visualizacao/dtb/bahia/canudos.pdf) | firme (a distância de ~10 km é aproximada; conferir no mapa ao desenhar) |
+| Canudos era distrito (de Euclides da Cunha); é município desde 1985; a Canudos atual fica na beira do açude, a menos de 3 km das ruínas | 25/02/1985; sede a 0,2 km da água e 2,6 km das ruínas | [IBGE, histórico de Canudos](https://biblioteca.ibge.gov.br/visualizacao/dtb/bahia/canudos.pdf); medida em `preparar.py` com a sede do IBGE, o contorno do açude e o ponto "Canudos Submersa" do OSM | firme (a nota da pesquisa falava em ~10 km do antigo Cocorobó; a medida no mapa não confirma, e o vídeo usa a medida) |
 | Cocorobó 245 milhões de m³; Sobradinho 34,1 bilhões; cabem ~139 | 34.100 ÷ 245 = 139,2 | UNEB (Cocorobó); Chesf (Sobradinho) | firme (conta) |
 | Ruínas da igreja aparecem em secas: 1997 e 2013 | — | [P. Rossi, TFG FAU-USP](https://bdta.abcd.usp.br/directbitstream/2bd858f2-3f13-4a90-bc72-5a4d990b870e/2021_PedroRossi.pdf) | firme para 1997 e 2013 (outras fontes citam 1994 e 1996; o vídeo diz "há registros em", sem dizer que foram as únicas) |
 | Euclides da Cunha registrou em Os Sertões a profecia de que o sertão viraria praia | "o certão virará praia" (1902) | [Revista Landa/UFSC](https://revistalanda.ufsc.br/wp-content/uploads/2023/10/15-O-sertao-vai-virar-mar_diagramado.pdf) | firme; o vídeo não atribui a frase a Conselheiro (autoria contestada) |
@@ -68,6 +68,11 @@ Situação: **firme** (fonte oficial ou acadêmica), **divergente** (fontes disc
 | 28 a 35 casas por pessoa deslocada | 2,05 milhões ÷ 72 mil = 28,5; ÷ 59.265 = 34,6 | contas acima | firme (conta) |
 | Itaparica: mais de 90 casas por pessoa; garante quase o dobro de Sobradinho, e saiu menos gente | Luiz Gonzaga 911,1 MW médios (ANEEL SIGA) → 3,71 milhões de casas ÷ 40 mil = 93; 911,1 ÷ 504,5 = 1,8 | ANEEL, EPE, Fundaj | firme (conta) |
 | Em 2023, famílias de Sento Sé ainda na Justiça pedindo reparação | TJ-BA, 2023 | [Bahia Notícias, 29/03/2023](https://www.bahianoticias.com.br/municipios/noticia/33465-atingidos-pela-construcao-da-barragem-de-sobradinho-podem-receber-indenizacao-de-rdollar-65-bilhoes) | imprensa; o vídeo não cita o valor nem o resultado (andamento não confirmado) |
+
+## Posições desenhadas (não são afirmações da narração)
+
+- Sedes antigas de Sobradinho: sem coordenada publicada. Marcadas no leito antigo do rio (linha do São Francisco no OSM), à distância do IBGE da sede nova; erro de 0 a 1 km, e de 4,7 km em Pilão Arcado (o leito não passa a 7 km). Na tela: "posição aproximada". O OSM tem um ponto "velha Remanso" a 6,2 km da sede nova, coerente.
+- Lago de 2015: simulação com a ocorrência de água do JRC (pixels com água quase o tempo todo), ajustada à área de 1.184 km² do ONS. Na tela: "simulação". O lago cheio com o mesmo dado (água em pelo menos 5 % do tempo) dá 3.929 km², perto dos 3.985 km² do ONS.
 
 ## Fora do vídeo de propósito
 
