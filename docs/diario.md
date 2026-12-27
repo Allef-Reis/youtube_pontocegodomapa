@@ -25,7 +25,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 | Canal | @PontoCegodoMapa criado. Banner e foto com a malha do IBGE prontos em `canal/saida/` (subir de novo no Studio). |
 | Telefone verificado | **Não.** Bloqueia a capa personalizada. |
 | Vídeo 00 (piloto, trecho de 1 min) | Publicado como **público** em 26/12. Recomendação pendente: deixar não listado. |
-| Vídeo 01, Sete Quedas | Arquivo final renderizando de novo (rodapé corrigido). Título novo aprovado. Upload salvo como rascunho no Studio. |
+| Vídeo 01, Sete Quedas | **Pronto e conferido** em 27/12 (`saida/sete-quedas.mp4`, 8min58s, malha do IBGE, título novo). Falta o autor subir o arquivo e publicar. |
 | Vídeo 02, Sergipe | Vídeo pronto com a malha do IBGE, voz Alex nas falas do autor. Falta o autor gravar `opiniao` e `fecho`. |
 | Skills do projeto | `checagem-fatos`, `embalagem-ctr`, `radar-pauta` criadas. Outras 7 especificadas no relatório. |
 
@@ -165,7 +165,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [ ] Dizer o que fazer com `tmp.pdf`, `mun_dens.json` e `uf_all.json`.
 
 **Do Claude**
-- [ ] Conferir os quadros do novo render do vídeo 01.
+- [x] Conferir os quadros do novo render do vídeo 01 (27/12: rodapé sem sobreposição, título novo no quadro).
 - [ ] Refazer o vídeo 02 e os capítulos quando as gravações do autor chegarem.
 - [ ] Derivar de 2 a 4 Shorts do vídeo 02, com "Related video" para o longo.
 - [ ] Ajustes de áudio (loudnorm em duas passagens, dicionário de pronúncia) e de câmera (easing, zoom de van Wijk) no motor.
