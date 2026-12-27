@@ -9,6 +9,8 @@
 
 ## Ordem de estreia sugerida
 
+A ordem atualizada, com datas e prazos do autor, está em `docs/cronograma.md`. A lista abaixo é a original, de 26/12/2026.
+
 1. A cachoeira gigante que o Brasil afogou (roteiro 21)
 2. E se todos os brasileiros morassem em Sergipe? (roteiro 30)
 3. Por que quase metade do Brasil é tão vazia? (roteiro 1), que reaproveita o piloto

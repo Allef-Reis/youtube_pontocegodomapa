@@ -28,11 +28,12 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 | Vídeo 01, Sete Quedas | **Publicado** em 27/12 com o arquivo novo (malha do IBGE, título "Mais água que o Niágara..."). |
 | Vídeo 02, Sergipe | Vídeo pronto com a malha do IBGE, voz Alex nas falas do autor. Falta o autor gravar `opiniao` e `fecho`. |
 | Skills do projeto | As 10 criadas em `.claude/skills/`: checagem-fatos, embalagem-ctr, radar-pauta, roteiro-ppp, anti-molde, mapa-animado, audio-narracao, kit-publicacao, derivar-shorts, pos-analise-48h. |
+| Cronograma | `docs/cronograma.md`: longo a cada 15 dias (domingo 11h), próximo em 10/01 (vídeo 02). Radar de tendências às segundas. |
 | Motor | Voo de van Wijk, curvas cúbica e quíntica, contador com algarismos fixos, volume em duas passagens, dicionário de pronúncia comum. |
 
 ---
 
-## 26/12/2026 (sexta-feira)
+## 26/12/2026 (sábado)
 
 ### Manhã: estrutura inicial (commit `9c1e094`)
 
@@ -116,7 +117,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 
 ---
 
-## 27/12/2026 (sábado)
+## 27/12/2026 (domingo)
 
 ### Manhã: upload do vídeo 01
 
@@ -193,6 +194,24 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 **Discutido**
 - O teste da anti-molde entre os vídeos 01 e 02 achou só 9 sequências de 4 palavras em comum, quase todas números por extenso. A de estilo, "conta aqui nos comentários", deve variar no vídeo 03.
 
+### Noite: cronograma e radar de tendências
+
+**O que foi feito**
+- `docs/cronograma.md`: ritmo (longo a cada 15 dias, domingo 11h; Shorts terça e quinta 12h e a terça seguinte; radar às segundas; pós-análise às terças), o que o autor faz em cada vídeo (cerca de 1 h), calendário de 14 vídeos longos até 27/06/2027 com os prazos do autor, calendário dos Shorts, a vaga coringa para tendências e os marcos.
+- `ferramentas/radar_tendencias.py`: varre Google Trends Brasil, Wikipédia pt (só o que cresceu 1,5x sobre a semana anterior) e Google Notícias (manchetes com palavras de geografia), cruza com municípios do Censo, estados, países (API do IBGE) e regiões, e grava `reports/radar/AAAA-MM-DD.md` e `historico.csv`.
+- Skill `radar-tendencias`: lê o relatório, aplica 4 filtros (lugar e mapa, pergunta que sobrevive à notícia, prazo e dado, sem exploração de tragédia), roda a `radar-pauta` e decide.
+- Tarefa agendada do Windows "PontoCegoDoMapa - Radar de tendencias": toda segunda às 8h roda o script e grava o relatório (log em `reports/radar/ultimo.log`, fora do Git). Testada em 27/12: resultado 0.
+- Corrigido o dia da semana no diário: 26/12 foi sábado e 27/12, domingo.
+
+**Decisões**
+- Nova ordem a partir do vídeo 03: cidades debaixo d'água (série com Sete Quedas), menor e maior município, Noronha, França, enclaves, Brasil vazio com ângulo novo, o lugar que some debaixo d'água...
+- Uma vaga coringa por mês para tendência; notícia rápida demais vira Short em 48 h.
+- Domingo 11h é ponto de partida; trocar pela hora do público quando o Studio tiver dados.
+
+**Discutido**
+- Primeiro radar (27/12): cheia histórica do Rio Dourados e do Rio Paraguai em MS, com rompimento de barragem; "tsunami meteorológico" em Santa Catarina; Cuba e a fronteira de Roraima. A cheia bate com o roteiro 15, candidato a antecipar. Nada checado ainda: manchete é pista, não fato.
+- Primeiros testes do radar acharam erros, corrigidos: "para" lido como "Pará" (comparação sem acento), nome de jornal contando como lugar, cruzamento com a pauta frouxo demais.
+
 ---
 
 ## Pendências em aberto
@@ -202,7 +221,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [ ] Opcional: trocar a legenda do vídeo 01 no Studio pelo `legenda.srt` novo (sem blocos soltos).
 - [ ] Verificar o telefone no Studio (libera a capa personalizada).
 - [ ] Decidir o piloto: não listado, ou público sem "[teste]" no título.
-- [ ] Gravar `videos/02-sergipe/autor/opiniao` e `fecho` no celular.
+- [ ] Gravar `videos/02-sergipe/autor/opiniao` e `fecho` no celular **até 06/01** (estreia em 10/01).
 - [ ] Subir de novo o banner e a foto (malha do IBGE) no Studio.
 - [x] Subir o arquivo novo do vídeo 01 e publicar (27/12).
 - [ ] Dizer o que fazer com `tmp.pdf`, `mun_dens.json` e `uf_all.json`.
@@ -215,4 +234,6 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [x] Ajustes de áudio e de câmera no motor (27/12).
 - [x] As outras 7 skills (27/12).
 - [ ] Usar o voo de van Wijk e o contador no vídeo 03.
+- [ ] 28/12: embalagem do vídeo 03 (cidades debaixo d'água) para o autor aprovar.
+- [ ] Ler o radar toda segunda e decidir (a tarefa do Windows "PontoCegoDoMapa - Radar de tendencias" roda o script às 8h; se o computador estiver desligado, roda quando ligar).
 - [ ] Reordenar a pauta conforme o relatório de canais de referência, com aprovação do autor.
