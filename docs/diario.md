@@ -223,6 +223,20 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - Série renomeada para "O que a água cobriu": "afogou" e "engoliu" são fórmulas dos concorrentes, e "afogou" já está no título do vídeo 01.
 - Números que divergem não entram na capa nem no título; no vídeo, aparecem com as duas fontes.
 
+### Noite: checagem e roteiro do vídeo 03
+
+**O que foi feito**
+- Três pesquisas em paralelo, com notas em `videos/03-cidades-debaixo-dagua/pesquisa/`: a lista das sedes cobertas (24, sendo 22 com fonte firme), Sobradinho e Canudos, e os dados para mapas e energia (licenças, ANEEL, ONS, ANA). As séries diárias do reservatório (SAR/ANA) foram para `dados/baixados/sar/`, fora do Git.
+- `fatos.md`: cada afirmação da narração com valor, fonte e situação (firme, divergente, estimativa, imprensa), mais o que ficou fora de propósito.
+- `narracao.json` e `roteiro.md`: 8 capítulos, 8min32s com a tela final; gancho termina em 0:28; pergunta do meio em 43 %; 2 falas [AUTOR] (`opiniao` e `fecho`).
+- `ferramentas/roteiro_md.py`: gera o `roteiro.md` a partir da narração e dos tempos reais.
+
+**Decisões**
+- Canudos fica fora da contagem das 24 (era distrito em 1969) e entra como capítulo próprio, "a cidade que acabou duas vezes".
+- Números que divergem aparecem com as duas pontas: deslocados de Sobradinho (59 mil pela Chesf, 72 mil por estudos), área do lago ("cerca de 4.000 km²"), distância de Jaguaribara (50 ou 60 km).
+- Fora do vídeo: "maior lago artificial" (depende do critério), soma nacional de deslocados, nome atual da empresa, números de irrigação.
+- A pergunta do meio foi reescrita porque repetia a construção do vídeo 01 ("Antes de seguir: você..."), achada pela anti-molde.
+
 ---
 
 ## Pendências em aberto
@@ -233,6 +247,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [ ] Verificar o telefone no Studio (libera a capa personalizada).
 - [ ] Decidir o piloto: não listado, ou público sem "[teste]" no título.
 - [ ] Gravar `videos/02-sergipe/autor/opiniao` e `fecho` no celular **até 06/01** (estreia em 10/01).
+- [ ] Gravar `videos/03-cidades-debaixo-dagua/autor/opiniao` e `fecho` **até 07/01** (estreia em 24/01).
 - [ ] Subir de novo o banner e a foto (malha do IBGE) no Studio.
 - [x] Subir o arquivo novo do vídeo 01 e publicar (27/12).
 - [ ] Dizer o que fazer com `tmp.pdf`, `mun_dens.json` e `uf_all.json`.
@@ -246,6 +261,7 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 - [x] As outras 7 skills (27/12).
 - [ ] Usar o voo de van Wijk e o contador no vídeo 03.
 - [x] Embalagem do vídeo 03 aprovada (27/12).
-- [ ] Vídeo 03: checagem de fatos (lista oficial das sedes cobertas), roteiro e falas [AUTOR] para o autor gravar até 07/01.
+- [x] Vídeo 03: checagem de fatos e roteiro (27/12).
+- [ ] Vídeo 03: mapas, trilha, capa e render (depois das gravações do autor, ou com a voz Alex no lugar).
 - [ ] Ler o radar toda segunda e decidir (a tarefa do Windows "PontoCegoDoMapa - Radar de tendencias" roda o script às 8h; se o computador estiver desligado, roda quando ligar).
 - [ ] Reordenar a pauta conforme o relatório de canais de referência, com aprovação do autor.

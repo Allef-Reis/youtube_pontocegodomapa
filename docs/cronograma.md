@@ -32,7 +32,7 @@ Ordem proposta a partir do relatório `reports/Canais de referência e skills.md
 |---|---|---|---|---|---|---|---|
 | 01 | 27/12/2026 | Mais água que o Niágara: a cachoeira que o Brasil afogou (Sete Quedas) | 21 | O que a água cobriu | ok | ok | **Publicado** |
 | 02 | 10/01/2027 | Coloquei 203 milhões de brasileiros no menor estado do país | 30 | E se... com a conta | ok | até 06/01 | Pronto, faltam as 2 falas do autor |
-| 03 | 24/01/2027 | Onde foram parar as cidades que viraram lago? (Sobradinho e Canudos) | 27 | O que a água cobriu | ok | 07/01 | Embalagem aprovada em 27/12; próximo: fatos e roteiro |
+| 03 | 24/01/2027 | Onde foram parar as cidades que viraram lago? (Sobradinho e Canudos) | 27 | O que a água cobriu | ok | 07/01 | Fatos e roteiro prontos (8min32s); faltam as 2 falas do autor |
 | 04 | 07/02/2027 | O menor e o maior município do Brasil (tema novo) | novo | Brasil em números do IBGE | 11/01 | 21/01 | Pauta |
 | 05 | 21/02/2027 | Noronha fica perto do RN. Por que é de Pernambuco? | 16 | Brasil oceânico | 25/01 | 04/02 | Pauta |
 | 06 | 07/03/2027 | A França faz fronteira com o Brasil | 23 | Fronteiras estranhas | 08/02 | 18/02 | Pauta |
