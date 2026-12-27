@@ -11,7 +11,7 @@ import os, sys, json, subprocess
 from concurrent.futures import ProcessPoolExecutor
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.join(RAIZ, 'ferramentas'))
-from motor import ffmpeg, FPS
+from motor import ffmpeg, FPS, loudnorm2
 PY = sys.executable
 
 def parte(args):
@@ -49,10 +49,14 @@ def main():
     MIX = (f"[2:a]apad=whole_dur={dur:.2f},highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,asplit[v][k];"
            "[1:a]loudnorm=I=-25:TP=-2,aresample=48000[m];"
            "[m][k]sidechaincompress=threshold=0.02:ratio=5:attack=60:release=600[d];"
-           "[v]pan=stereo|c0=c0|c1=c0[v2];[v2][d]amix=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]")
+           "[v]pan=stereo|c0=c0|c1=c0[v2];[v2][d]amix=2:normalize=0:duration=first[a]")
+    mix = os.path.join(C, 'mix.wav')            # mixagem antes do volume final
+    subprocess.run([ffmpeg(), '-y', '-loglevel', 'error', '-i', os.path.join(C, 'trilha.wav'), '-i', os.path.join(C, 'trilha.wav'),
+                    '-i', os.path.join(C, 'voz.wav'), '-filter_complex', MIX, '-map', '[a]',
+                    '-t', f'{dur:.3f}', '-ar', '48000', mix], check=True)
     final = os.path.join(S, nome + '.mp4')
-    subprocess.run([ffmpeg(), '-y', '-loglevel', 'error', '-i', os.path.join(C, 'filme.mp4'), '-i', os.path.join(C, 'trilha.wav'),
-                    '-i', os.path.join(C, 'voz.wav'), '-filter_complex', MIX, '-map', '0:v', '-map', '[a]',
+    subprocess.run([ffmpeg(), '-y', '-loglevel', 'error', '-i', os.path.join(C, 'filme.mp4'), '-i', mix,
+                    '-af', loudnorm2(mix) + ',aresample=48000', '-map', '0:v', '-map', '1:a',
                     '-c:v', 'copy', '-shortest', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', final], check=True)
     print('pronto:', final)
 

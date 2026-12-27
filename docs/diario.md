@@ -25,9 +25,10 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 | Canal | @PontoCegodoMapa criado. Banner e foto com a malha do IBGE prontos em `canal/saida/` (subir de novo no Studio). |
 | Telefone verificado | **Não.** Bloqueia a capa personalizada. |
 | Vídeo 00 (piloto, trecho de 1 min) | Publicado como **público** em 26/12. Recomendação pendente: deixar não listado. |
-| Vídeo 01, Sete Quedas | **Pronto e conferido** em 27/12 (`saida/sete-quedas.mp4`, 8min58s, malha do IBGE, título novo). Falta o autor subir o arquivo e publicar. |
+| Vídeo 01, Sete Quedas | **Publicado** em 27/12 com o arquivo novo (malha do IBGE, título "Mais água que o Niágara..."). |
 | Vídeo 02, Sergipe | Vídeo pronto com a malha do IBGE, voz Alex nas falas do autor. Falta o autor gravar `opiniao` e `fecho`. |
-| Skills do projeto | `checagem-fatos`, `embalagem-ctr`, `radar-pauta` criadas. Outras 7 especificadas no relatório. |
+| Skills do projeto | As 10 criadas em `.claude/skills/`: checagem-fatos, embalagem-ctr, radar-pauta, roteiro-ppp, anti-molde, mapa-animado, audio-narracao, kit-publicacao, derivar-shorts, pos-analise-48h. |
+| Motor | Voo de van Wijk, curvas cúbica e quíntica, contador com algarismos fixos, volume em duas passagens, dicionário de pronúncia comum. |
 
 ---
 
@@ -152,22 +153,66 @@ Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto 
 **Decisões**
 - Criado este diário. O Claude atualiza ao fim de cada sessão de trabalho.
 
+### Tarde: vídeo 01 publicado
+
+**O que foi feito**
+- O autor subiu o arquivo novo do vídeo 01 (o de 27/12, 13:54).
+
+**Decisões**
+- **Mínimo de validações para o autor** a partir do vídeo 03. O Claude decide e confere sozinho o que for técnico ou verificável (fatos, quadros, legenda, capítulos, créditos, áudio, descrição, campos do Studio). O autor só: escolhe a pergunta, aprova título e capa num passo só, grava as falas [AUTOR] e publica.
+
+### Fim da tarde: Shorts do vídeo 01
+
+**O que foi feito**
+- `ferramentas/shorts.py`: gera Shorts 1080×1920 a partir do vídeo longo e de um `shorts.json` (trechos, manchete, recorte do quadro, crédito). Layout: manchete no topo, o quadro recortado em 1500 px no centro, legenda grande embaixo e a chamada "Vídeo completo no link abaixo" no fim.
+- Três Shorts do vídeo 01 em `videos/01-sete-quedas/saida/shorts/`: "14 dias" (43 s), "5 vezes o Niágara" (39 s) e "Ainda está lá" (40 s). Kit de publicação em `videos/01-sete-quedas/shorts.md`.
+- `ferramentas/legenda.py` corrigido: não deixa mais blocos com 1 ou 2 palavras soltas ("Iguaçu juntos?", "Em 2025,"). Legendas dos vídeos 00, 01 e 02 refeitas.
+
+**Decisões**
+- Shorts com o quadro inteiro do mapa (recortado), não um corte vertical do centro, para manter texto e mapa juntos. O crédito do OSM é redesenhado no Short porque o recorte corta o canto original.
+- Publicar um Short por dia, começando pelo "14 dias", sempre com "Vídeo relacionado" apontando para o vídeo longo.
+- No título do terceiro Short, evitar a palavra "gigante" (parecida com o título do concorrente).
+
+### Noite: motor e as 7 skills restantes
+
+**O que foi feito**
+- `ferramentas/motor.py`:
+  - `trilho(..., voo='vanwijk', curva=quintica)`: voo de van Wijk e Nuij (o mesmo do d3), que afasta, atravessa e aproxima nos deslocamentos longos. O padrão continua `'log'`, então os vídeos 01 e 02 não mudam.
+  - Curvas `cubica` e `quintica` para câmera.
+  - `contador()` e `spr_num()`: número que corre com algarismos de largura fixa, sem tremer (o Pillow daqui não tem raqm, então cada algarismo vai numa célula fixa).
+  - `loudnorm2()`: volume final em duas passagens.
+- `ferramentas/montar.py`: a mixagem vai para `cache/mix.wav` e o volume final é aplicado com as medidas da primeira passagem. Vídeo 02 remixado: -14,0 LUFS, pico -1,4 dB (antes -14,1).
+- `ferramentas/pronuncia.json`: dicionário de pronúncia comum a todos os vídeos (antes ficava dentro do `narrar.py`). A variante com maiúscula é criada sozinha, e as expressões longas são trocadas antes das curtas ("hab/km²" antes de "km").
+- Sete skills novas em `.claude/skills/`, todas escritas para pedir o mínimo ao autor: roteiro-ppp, anti-molde, mapa-animado, audio-narracao, kit-publicacao, derivar-shorts, pos-analise-48h.
+
+**Decisões**
+- Novidades do motor entram como opção, não como padrão, para não mudar vídeos já conferidos.
+- "Itaipu" e "Paraguai" ficaram fora do dicionário: a leitura comum já acerta, e entrada sem teste de ouvido pode piorar.
+- A pós-análise pede ao autor só dois prints do Studio (Alcance e Engajamento), numa mensagem.
+
+**Discutido**
+- O teste da anti-molde entre os vídeos 01 e 02 achou só 9 sequências de 4 palavras em comum, quase todas números por extenso. A de estilo, "conta aqui nos comentários", deve variar no vídeo 03.
+
 ---
 
 ## Pendências em aberto
 
 **Do autor**
+- [ ] Subir os 3 Shorts do vídeo 01 (um por dia), com vídeo relacionado. Ver `videos/01-sete-quedas/shorts.md`.
+- [ ] Opcional: trocar a legenda do vídeo 01 no Studio pelo `legenda.srt` novo (sem blocos soltos).
 - [ ] Verificar o telefone no Studio (libera a capa personalizada).
 - [ ] Decidir o piloto: não listado, ou público sem "[teste]" no título.
 - [ ] Gravar `videos/02-sergipe/autor/opiniao` e `fecho` no celular.
 - [ ] Subir de novo o banner e a foto (malha do IBGE) no Studio.
-- [ ] Subir o arquivo novo do vídeo 01 no rascunho, com o título novo, e publicar.
+- [x] Subir o arquivo novo do vídeo 01 e publicar (27/12).
 - [ ] Dizer o que fazer com `tmp.pdf`, `mun_dens.json` e `uf_all.json`.
 
 **Do Claude**
 - [x] Conferir os quadros do novo render do vídeo 01 (27/12: rodapé sem sobreposição, título novo no quadro).
 - [ ] Refazer o vídeo 02 e os capítulos quando as gravações do autor chegarem.
 - [ ] Derivar de 2 a 4 Shorts do vídeo 02, com "Related video" para o longo.
-- [ ] Ajustes de áudio (loudnorm em duas passagens, dicionário de pronúncia) e de câmera (easing, zoom de van Wijk) no motor.
-- [ ] Criar as outras skills: roteiro-ppp, anti-molde, mapa-animado, audio-narracao, kit-publicacao, derivar-shorts, pos-analise-48h.
+- [x] Shorts do vídeo 01 (27/12).
+- [x] Ajustes de áudio e de câmera no motor (27/12).
+- [x] As outras 7 skills (27/12).
+- [ ] Usar o voo de van Wijk e o contador no vídeo 03.
 - [ ] Reordenar a pauta conforme o relatório de canais de referência, com aprovação do autor.

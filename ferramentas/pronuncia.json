@@ -1,0 +1,13 @@
+{
+  "_como_usar": "Grafia certa -> como o sintetizador deve ler. Vale para todos os vídeos; a legenda mantém a grafia certa. A variante com inicial maiúscula é criada sozinha. Um vídeo pode acrescentar as suas em narracao.json, no campo pronuncia, e elas valem mais que estas.",
+  "queda": "quêda",
+  "quedas": "quêdas",
+  "Drummond": "Drumõ",
+  "Velho Chico": "Velho Xico",
+  "MapBiomas": "Map Biomas",
+  "IBGE": "i bê gê é",
+  "OpenStreetMap": "Open Street Map",
+  "km²": "quilômetros quadrados",
+  "km": "quilômetros",
+  "hab/km²": "habitantes por quilômetro quadrado"
+}

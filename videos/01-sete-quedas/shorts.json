@@ -1,0 +1,15 @@
+{
+  "video": "saida/sete-quedas.mp4",
+  "srt": "saida/legenda.srt",
+  "cta": ["Vídeo completo", "no link abaixo"],
+  "recorte": [60, 1500],
+  "credito": "Mapa: © colaboradores do OpenStreetMap · Divisas: IBGE · Relevo: Copernicus DEM",
+  "shorts": [
+    {"id": "14-dias", "manchete": ["SUMIU", "EM 14 DIAS"],
+     "trechos": [[0.6, 6.9], [340.2, 374.5]]},
+    {"id": "5-niagaras", "manchete": ["5 VEZES", "O NIÁGARA"],
+     "trechos": [[62.7, 98.7]]},
+    {"id": "ainda-esta-la", "manchete": ["AINDA", "ESTÁ LÁ"],
+     "trechos": [[0.6, 6.9], [434.0, 458.3], [506.0, 512.8]]}
+  ]
+}

@@ -19,15 +19,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import voz
 
 # Correções de pronúncia do sintetizador (só no áudio; a legenda mantém a grafia certa).
-# Cada vídeo pode acrescentar as suas em narracao.json, no campo "pronuncia".
-PRONUNCIA = {
-    'queda': 'quêda', 'quedas': 'quêdas', 'Queda': 'Quêda', 'Quedas': 'Quêdas',
-    'Drummond': 'Drumõ',
-}
+# O dicionário comum fica em ferramentas/pronuncia.json; cada vídeo pode acrescentar
+# as suas em narracao.json, no campo "pronuncia".
+PRONUNCIA = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+             'pronuncia.json'), encoding='utf8')).items() if not k.startswith('_')}
 
 def pronunciar(texto, extra):
-    for a, b in {**PRONUNCIA, **extra}.items():
-        texto = re.sub(r'\b%s\b' % re.escape(a), b, texto)
+    regras = {**PRONUNCIA, **extra}
+    for a in list(regras):
+        if a[:1].islower(): regras.setdefault(a[0].upper() + a[1:], regras[a][0].upper() + regras[a][1:])
+    for a in sorted(regras, key=len, reverse=True):          # "hab/km²" antes de "km²" e de "km"
+        texto = re.sub(r'(?<![\w/])%s(?![\w²])' % re.escape(a), regras[a], texto)
     return texto
 
 def frases(texto):

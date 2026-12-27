@@ -40,7 +40,12 @@ def blocos(texto):
     """Agrupa frases em blocos que cabem em MAX_LINHAS linhas."""
     frases = []
     for f in re.split(r'(?<=[.!?])\s+', texto.strip()):
-        frases += re.split(r'(?<=,)\s+', f) if len(quebrar(f)) > MAX_LINHAS else [f]
+        if len(quebrar(f)) <= MAX_LINHAS: frases.append(f); continue
+        pedacos = []
+        for x in re.split(r'(?<=,)\s+', f):   # pedaço de 1 ou 2 palavras ("Em 2025,") vai junto do seguinte
+            if pedacos and len(pedacos[-1].split()) <= 2: pedacos[-1] += ' ' + x
+            else: pedacos.append(x)
+        frases += pedacos
     saida, atual = [], ''
     for f in frases:
         junto = f'{atual} {f}'.strip()
@@ -48,10 +53,22 @@ def blocos(texto):
         else: atual = junto
     saida.append(atual)
     final = []
-    for b in saida:  # frase que sozinha passa de 2 linhas: corta de 2 em 2 linhas
-        ls = quebrar(b)
-        final += [' '.join(ls[i:i + MAX_LINHAS]) for i in range(0, len(ls), MAX_LINHAS)]
+    for b in saida:  # frase que sozinha passa de 2 linhas: reparte em blocos de tamanho parecido
+        final += b and (repartir(b) if len(quebrar(b)) > MAX_LINHAS else [b]) or []
     return final
+
+def repartir(b):
+    """Divide em n blocos equilibrados (sem sobra de 1 ou 2 palavras soltas no fim)."""
+    ps = b.split()
+    for n in range(2, len(ps) + 1):
+        alvo = len(b) / n; partes, atual = [], []
+        for p in ps:
+            if atual and len(partes) < n - 1 and len(' '.join(atual + [p])) > alvo + 6:
+                partes.append(' '.join(atual)); atual = [p]
+            else: atual.append(p)
+        partes.append(' '.join(atual))
+        if all(len(quebrar(x)) <= MAX_LINHAS for x in partes): return partes
+    return [b]
 
 def main(pasta):
     tp = os.path.join(pasta, 'cache', 'tempos.json')
