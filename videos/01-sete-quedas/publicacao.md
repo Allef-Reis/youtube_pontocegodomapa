@@ -1,4 +1,4 @@
-# Publicação: A cachoeira gigante que o Brasil afogou
+# Publicação: Mais água que o Niágara (Sete Quedas)
 
 Arquivos em `saida/`: `sete-quedas.mp4`, `capa.png` (1280 × 720) e `legenda.srt`.
 Passo a passo do Studio: [docs/upload.md](../../docs/upload.md).
@@ -7,12 +7,14 @@ Fatos e links completos: [reports/Fatos sobre Sete Quedas.md](../../reports/Fato
 ## Título
 
 ```
-A cachoeira gigante que o Brasil afogou (Sete Quedas)
+Mais água que o Niágara: a cachoeira que o Brasil afogou (Sete Quedas)
 ```
+
+Trocado em 27/12/2026: o título anterior, "A cachoeira gigante que o Brasil afogou", ficava quase igual ao do SSC Brasil ("Sete Quedas - O gigante que o Brasil afogou", 562 mil views). Ver reports/Canais de referência e skills.md.
 
 Alternativas para teste A/B:
 - `Sete Quedas: a cachoeira que sumiu em 14 dias`
-- `Mais água que o Niágara: a cachoeira que o Brasil afogou`
+- `A cachoeira gigante que o Brasil afogou` (evitar: parecido demais com o do SSC Brasil)
 
 ## Descrição
 
@@ -21,13 +23,13 @@ Na fronteira entre o Brasil e o Paraguai existia uma cachoeira com mais água qu
 
 Capítulos
 0:00 A cachoeira que sumiu
-0:31 Um rio que virava cachoeira
-1:35 O lugar por onde não se passava
-2:55 Uma fronteira escrita até a cachoeira
-4:22 Os últimos dias
-6:08 O que ficou
-7:26 Quem perdeu mais
-8:02 Itaipu valeu Sete Quedas?
+0:35 Um rio que virava cachoeira
+1:39 O lugar por onde não se passava
+2:59 Uma fronteira escrita até a cachoeira
+4:35 Os últimos dias
+6:20 O que ficou
+7:38 Quem perdeu mais
+8:15 Itaipu valeu Sete Quedas?
 
 Fontes principais
 - Vazão e números das quedas: World Waterfall Database (arquivo): https://web.archive.org/web/20130722162858/http://www.worldwaterfalldatabase.com/waterfall/Guaira-Salto-del-103/

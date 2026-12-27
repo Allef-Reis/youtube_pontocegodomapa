@@ -9,3 +9,4 @@ Canal **Ponto Cego do Mapa**: perguntas sobre lugares, com mapas animados e narr
 - Não invente dados. Separe fato de hipótese quando historiadores ou cientistas divergem.
 - Vídeos, áudios e modelos não vão para o Git.
 - Este repositório é separado do canal "Rotina com IA".
+- Ao fim de cada sessão de trabalho, acrescente a entrada do dia em `docs/diario.md` (feito, decisões com motivo, discutido, pendências) e atualize o painel e as pendências.

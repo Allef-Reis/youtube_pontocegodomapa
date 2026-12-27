@@ -389,7 +389,7 @@ def sobre(fr, t, cam):
     a = win(t, I('abertura', 4) + 0.3, b0('quedas') - 0.3, 0.8, 0.8)
     if a > 0:
         escurecer(fr, 0.55 * a)
-        put(fr, spr([L('A CACHOEIRA GIGANTE', s=96), L([('QUE O BRASIL ', BRANCO), ('AFOGOU', OURO)], s=96)]), 960, 400, a, centro=True)
+        put(fr, spr([L('MAIS ÁGUA QUE O NIÁGARA', s=96), L([('E O BRASIL ', BRANCO), ('AFOGOU', OURO)], s=96)]), 960, 400, a, centro=True)
 
     # ---------- capítulos ----------
     for bid, n, tit in CAP:
@@ -577,7 +577,7 @@ def sobre(fr, t, cam):
     # ---------- fontes no rodapé ----------
     for a0, b0_, txt in FONTES_TELA:
         al = win(t, a0 + 0.5, b0_ - 0.5, 1, 1) * 0.9 * (1 - win(t, I('ultimos_dias', 2), Z('ultimos_dias', 13) + 0.5))
-        if al > 0: put(fr, spr([L(txt, 'Regular', 21, (120, 138, 160))]), x, 1030, al)
+        if al > 0: put(fr, spr([L(txt, 'Regular', 21, (120, 138, 160))]), x, 996, al)
 
 # ---------- execução ----------
 def ffmpeg():

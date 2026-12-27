@@ -1,0 +1,173 @@
+# Diário do canal
+
+Registro do que foi conversado, decidido e deixado em aberto no projeto **Ponto Cego do Mapa**. Serve para consultar depois: por que algo foi feito de um jeito, o que já foi tentado e o que falta.
+
+**Como usar**
+- Uma entrada por dia de trabalho, da mais antiga para a mais nova. Horários de Brasília.
+- Cada entrada tem: **O que foi feito**, **Decisões** (com o motivo), **Discutido** (o que foi considerado e não virou decisão) e **Pendências**.
+- Ao fim de cada sessão de trabalho, o Claude acrescenta a entrada do dia. Decisões antigas não são apagadas: se mudarem, uma entrada nova registra a mudança e o motivo.
+- Detalhes ficam nos documentos citados. O diário resume e aponta.
+
+**Documentos de referência**
+- [plano.md](plano.md): decisões de base, ordem de estreia, checklist e monetização.
+- [identidade.md](identidade.md): nome, paleta, letras, persona e personalidade.
+- [roteiros-30-videos.md](roteiros-30-videos.md): a pauta.
+- [upload.md](upload.md): o que preencher no Studio.
+- Relatórios em [reports/](../reports/): fatos de Sete Quedas, políticas do YouTube, canais de referência e skills.
+- Skills do projeto em [.claude/skills/](../.claude/skills/).
+
+---
+
+## Painel: estado atual (atualizado em 27/12/2026)
+
+| Item | Situação |
+|---|---|
+| Canal | @PontoCegodoMapa criado. Banner e foto com a malha do IBGE prontos em `canal/saida/` (subir de novo no Studio). |
+| Telefone verificado | **Não.** Bloqueia a capa personalizada. |
+| Vídeo 00 (piloto, trecho de 1 min) | Publicado como **público** em 26/12. Recomendação pendente: deixar não listado. |
+| Vídeo 01, Sete Quedas | Arquivo final renderizando de novo (rodapé corrigido). Título novo aprovado. Upload salvo como rascunho no Studio. |
+| Vídeo 02, Sergipe | Vídeo pronto com a malha do IBGE, voz Alex nas falas do autor. Falta o autor gravar `opiniao` e `fecho`. |
+| Skills do projeto | `checagem-fatos`, `embalagem-ctr`, `radar-pauta` criadas. Outras 7 especificadas no relatório. |
+
+---
+
+## 26/12/2026 (sexta-feira)
+
+### Manhã: estrutura inicial (commit `9c1e094`)
+
+**O que foi feito**
+- Estrutura do repositório: `CLAUDE.md`, `README.md`, `docs/plano.md`, `docs/identidade.md`, `docs/roteiros-30-videos.md` com 30 roteiros.
+- Dados dos 5.570 municípios do Censo 2022 (`dados/municipios_2022.csv`), fontes Archivo Black e Inter.
+- Voz sintética Kokoro (`ferramentas/voz.py`) e o piloto `videos/00-piloto-brasil-vazio/` (trecho sobre o Brasil vazio).
+
+**Decisões**
+- Tema: perguntas sobre lugares, contadas com mapas. O tema de livros ficou de fora por exigir mais tempo.
+- O autor não aparece. Tempo disponível: 4 a 6 horas por semana.
+- Produção com o máximo de IA; a pergunta, a opinião e a aprovação final são do autor.
+- Ordem de estreia: Sete Quedas (roteiro 21), Sergipe (roteiro 30), Brasil vazio (roteiro 1). O Brasil vazio não abre o canal porque vários canais já fizeram o tema.
+- O segundo vídeo deve estar pronto antes de publicar o primeiro.
+
+### Tarde: configuração do canal e primeiro envio
+
+**O que foi feito**
+- Roteiro de configuração do Studio. Banner (2048×1152) e foto (800×800) gerados por `canal/marca.py`, com o mapa de luzes dos municípios e o anel turquesa do "ponto cego".
+- Perfil, descrição, marca d'água, país, palavras-chave, "não é para crianças" e padrões de upload configurados no Studio (categoria Educação, pt-BR, modelo de descrição com aviso de voz sintética).
+- Pasta `canal/saida/` limpa: ficam só os arquivos oficiais.
+- [upload.md](upload.md): mapa completo do que preencher ao subir um vídeo.
+- Capa e legenda (`.srt`) do piloto. A legenda usa o campo `legenda` (algarismos) e a voz lê o campo `texto` (por extenso).
+
+**Decisões**
+- Vídeo sempre com narração; o arquivo sem voz é só base de edição.
+- Conteúdo sintético: **"Não"** para mapas por código e voz sintética genérica.
+- O autor publicou o piloto como **público**. Recomendação dada: voltar para não listado ou tirar o "[teste]" do título. Ficou sem resposta.
+
+**Pendências**
+- Verificar o telefone no Studio (capa personalizada).
+
+### Tarde: vídeo 01, Sete Quedas (commit `d10bb33`)
+
+**O que foi feito**
+- Pesquisa aprofundada em quatro frentes (geografia e números, história e fronteira, últimos dias de 1982, Itaipu e quem perdeu). Relatório em `reports/Fatos sobre Sete Quedas.md`.
+- Instalação do ffmpeg (WinGet) e do ambiente `.venv`.
+- Narração, mapas com relevo Copernicus e lago do OSM, voz, trilha procedural e montagem.
+
+**Decisões**
+- O autor pediu o segundo vídeo "mais profissional, com mais conteúdo" e autorizou buscas aprofundadas e instalação de ferramentas.
+
+### Fim da tarde: fluxo de produção e políticas
+
+**O que foi feito**
+- O autor colou um modelo de produção em 5 etapas (CTR-first). Ficou registrado na memória do projeto e passou a valer.
+- Análise das políticas do YouTube: `reports/Políticas do YouTube para o canal.md`, com checklist de conformidade por vídeo.
+- Vídeo 01 ajustado ao fluxo: gancho com pergunta, pergunta para comentário perto de 4:10, tela final de 20 s, crédito do OpenStreetMap na tela.
+
+**Decisões**
+- Fluxo em 5 etapas: embalagem aprovada antes do roteiro, gancho PPP nos primeiros 30 s, render 1080p30 com conferência de quadros, kit de publicação, Shorts e análise de 48 h.
+- Mantidas as ferramentas do projeto (Kokoro, motor em Python/Cairo, paleta da identidade, pastas `videos/NN-nome/`) em vez das do modelo colado (edge-tts, Playwright).
+- Vídeo 01: título "A cachoeira gigante que o Brasil afogou (Sete Quedas)" com a capa A ("SUMIU EM 14 DIAS", 1982 × hoje). *Mudou em 27/12, ver abaixo.*
+- Políticas: crédito do OSM no canto do mapa e o aviso literal do Copernicus na descrição; fotos da Agência Brasil e de Itaipu não são livres para uso comercial; 3 a 5 hashtags; moderação rigorosa no vídeo de Sete Quedas (Avá-Guarani e fronteira).
+
+**Discutido**
+- Alavancas de crescimento: o risco de "conteúdo inautêntico" para canal com voz de IA, a importância da opinião do autor, divulgação em comunidades de Guaíra e do oeste do Paraná, séries e playlists, Shorts como porta de entrada (as horas dos Shorts não contam para a monetização), estoque de 2 ou 3 vídeos antes da estreia.
+- Monetização: a partir de 1º/02/2027, 1.000 inscritos e 8.000 horas em 12 meses. A primeira meta realista é o nível de apoio dos fãs (500 inscritos, 3.000 horas).
+
+### Noite: personalidade do canal e vídeo 02, Sergipe
+
+**O que foi feito**
+- Personalidade registrada em [identidade.md](identidade.md) e na memória do projeto.
+- Vídeo 02 do zero: embalagem, pesquisa com fontes (`videos/02-sergipe/fatos.md`), roteiro (`roteiro.md`), narração com falas do autor, motor de mapas reutilizável (`ferramentas/motor.py`), montagem genérica (`ferramentas/montar.py`), filme, trilha própria, capa "CABE?" e kit de publicação.
+- `ferramentas/narrar.py` passou a aceitar gravações do autor em `videos/NN-nome/autor/<id>.*`, com limpeza de ruído e nivelamento.
+
+**Decisões**
+- **Personalidade:** contador de histórias; olhar de quem vive em cidade grande do Sudeste ou Sul; a voz Alex narra e o autor grava só a opinião e o fecho no celular; assinatura do canal: **"a conta na tela"**. Nada de lembranças inventadas: o roteiro deixa espaço marcado para o autor.
+- Vídeo 02: título "Coloquei 203 milhões de brasileiros no menor estado do país" com a capa A ("CABE?"). Roteiro aprovado.
+- A pesquisa mudou a premissa: Sergipe com 203 milhões (9.257 por km²) seria menos apertada que Taboão da Serra (13.417). Isso virou a virada da história.
+- Frases sem fonte foram reescritas (ex.: "maior metrópole" saiu; "Aracaju nasceu pensando nisso" virou "tem um detalhe curioso").
+
+### Noite: malha oficial do IBGE (commit `90fed9d`)
+
+**Decisões**
+- Os contornos dos estados vinham do projeto Click That Hood, de licença não confirmada. Trocados pela **malha oficial do IBGE** (API de malhas v3) no vídeo 02, no vídeo 01 e no banner e na foto do canal. O piloto, já publicado, ficou como está.
+- Um módulo único, `ferramentas/ibge.py`, baixa e entrega a malha para todos.
+
+**Pendências**
+- Ficaram fora do Git três arquivos soltos na raiz, de origem desconhecida: `tmp.pdf`, `mun_dens.json`, `uf_all.json`.
+
+---
+
+## 27/12/2026 (sábado)
+
+### Manhã: upload do vídeo 01
+
+**O que foi feito**
+- O autor começou o upload do vídeo 01 no Studio e colou a descrição.
+- Capítulos recalculados a partir dos tempos atuais da narração (0:00, 0:35, 1:39, 2:59, 4:35, 6:20, 7:38, 8:15).
+- Os renders dos vídeos 01 e 02 com a malha do IBGE tinham parado quando a sessão anterior fechou.
+
+**Discutido**
+- A borda vermelha da descrição no Studio: não havia `<` nem `>`, e os 3.604 caracteres estavam dentro do limite. Ficou de o autor mandar a mensagem de erro, se houver.
+- O YouTube não deixa trocar o arquivo depois de publicado: por isso o envio fica como rascunho até o arquivo com a malha do IBGE ficar pronto.
+
+### Tarde: canais de referência e skills
+
+**O que foi feito**
+- Pesquisa em quatro frentes: canais internacionais, canais brasileiros, técnicas e ferramentas de mapa animado, crescimento e skills. Relatório: `reports/Canais de referência e skills.md`.
+- Três skills do projeto criadas em `.claude/skills/`: **checagem-fatos**, **embalagem-ctr**, **radar-pauta**.
+- Vídeo 01 renderizado com a malha do IBGE e o título novo. A conferência achou o crédito do rodapé encostando nas notas de fonte de cada cena: as notas subiram uma linha e o vídeo foi para um novo render.
+- Vídeo 02 terminado com a malha do IBGE e conferido (8min21s, −14,1 LUFS).
+
+**Decisões**
+- **Vídeo 01 troca de título** para "Mais água que o Niágara: a cachoeira que o Brasil afogou (Sete Quedas)". Motivo: o anterior era quase igual a "Sete Quedas - O gigante que o Brasil afogou", do SSC Brasil (562 mil views em 3 meses). O cartão de título dentro do vídeo também mudou. A capa continua ("SUMIU EM 14 DIAS").
+- **Skills próprias** em vez de instalar as da comunidade, que estão em beta e sem auditoria. Para analytics do canal, no futuro, um script próprio só de leitura.
+
+**Discutido (do relatório)**
+- Concorrentes diretos no Brasil: Capital Financeiro (511 mil inscritos; "Por que ninguém vive em..." passa de 1 milhão) e Mundo Entrópico (cresce rápido desde 2024). Nenhum faz "a conta na tela" nem usa dado oficial à vista.
+- Referências internacionais: RealLifeLore (mediana de 1,3 mi por vídeo) e Map Men (2,4 mi com cerca de 6 vídeos por ano).
+- Maior risco: os canais clonados de 2026, que repetem as mesmas perguntas e ficam com menos de 1.500 views. Um deles, "Mapa de Bolso", tem descrição quase igual à nossa. A defesa: ângulo próprio, conta e fonte na tela, voz do autor.
+- Pauta: Sete Quedas pode abrir a série "lugares que o Brasil afogou" (roteiro 27 logo depois); o roteiro 3 (Acre) acabou de ser feito por outro canal; temas sem dono: enclaves, menor e maior município, Censo 2022, Brasil oceânico, fronteiras estranhas.
+- Técnica: voz Kokoro é Apache 2.0 (uso comercial liberado); XTTS-v2 e F5-TTS não servem para canal monetizado; Sentinel-2 cloudless atual da EOX não é livre para uso comercial.
+
+### Tarde: diário
+
+**Decisões**
+- Criado este diário. O Claude atualiza ao fim de cada sessão de trabalho.
+
+---
+
+## Pendências em aberto
+
+**Do autor**
+- [ ] Verificar o telefone no Studio (libera a capa personalizada).
+- [ ] Decidir o piloto: não listado, ou público sem "[teste]" no título.
+- [ ] Gravar `videos/02-sergipe/autor/opiniao` e `fecho` no celular.
+- [ ] Subir de novo o banner e a foto (malha do IBGE) no Studio.
+- [ ] Subir o arquivo novo do vídeo 01 no rascunho, com o título novo, e publicar.
+- [ ] Dizer o que fazer com `tmp.pdf`, `mun_dens.json` e `uf_all.json`.
+
+**Do Claude**
+- [ ] Conferir os quadros do novo render do vídeo 01.
+- [ ] Refazer o vídeo 02 e os capítulos quando as gravações do autor chegarem.
+- [ ] Derivar de 2 a 4 Shorts do vídeo 02, com "Related video" para o longo.
+- [ ] Ajustes de áudio (loudnorm em duas passagens, dicionário de pronúncia) e de câmera (easing, zoom de van Wijk) no motor.
+- [ ] Criar as outras skills: roteiro-ppp, anti-molde, mapa-animado, audio-narracao, kit-publicacao, derivar-shorts, pos-analise-48h.
+- [ ] Reordenar a pauta conforme o relatório de canais de referência, com aprovação do autor.
